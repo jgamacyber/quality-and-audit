@@ -1,0 +1,43 @@
+{
+  "stage": "llm",
+  "env": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "sentence_transformers": "5.7.0",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.16.0",
+    "gpu": "Tesla T4"
+  },
+  "n_queries": 816,
+  "include_zeroshot": false,
+  "queries": "graph",
+  "pool_size_mean": 24.43,
+  "model": "ibm-granite/granite-3.3-8b-instruct",
+  "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+  "mode": "zeroshot",
+  "n_prompts": 19937,
+  "n_model_calls": 14464,
+  "n_cached": 5473,
+  "option_token_ids": {
+    "1": [
+      35
+    ],
+    "0": [
+      34
+    ]
+  },
+  "attn_implementation": "sdpa",
+  "scoring": "v2-assistant-start-ws-skip",
+  "option_mass_scope": "new_calls",
+  "option_mass": {
+    "mean": 0.9736,
+    "min": 0.9501851201057434,
+    "share_below_0.5": 0.0,
+    "n": 14464
+  },
+  "prompt_template": "prompts/relevance_v1.txt",
+  "prompt_sha256": "2cd2759ef9ea4a1fc155827c588689233632aabacef7b4a7af026062ce8d397c",
+  "wall_time_s": 6375.8,
+  "emissions_kg_co2eq": 0.023173935466721352,
+  "energy_kwh": 0.13998619686707298
+}

@@ -1,0 +1,47 @@
+{
+  "file_sha256": "e631de234a1fac057991773f015c221226940540f5602e1b70a3768eaff5cbd9",
+  "edges_total": 643,
+  "edges_by_sheet": {
+    "Relationships-AC": 51,
+    "AT": 15,
+    "AU": 29,
+    "CA": 35,
+    "CM": 39,
+    "CP": 38,
+    "IA": 17,
+    "IR": 22,
+    "MA": 16,
+    "MP": 29,
+    "PE": 59,
+    "PL": 23,
+    "PM": 84,
+    "PS": 25,
+    "PT": 3,
+    "RA": 22,
+    "SA": 53,
+    "SC": 33,
+    "SI": 24,
+    "SR": 26
+  },
+  "anomalies": {
+    "sem_referencia_iso": 971
+  },
+  "sp80053_in_corpus_with_edge": 30,
+  "pairs_strict": 43,
+  "pairs_expanded": 49,
+  "iso_rollups": {
+    "9.2.1": 1,
+    "9.2.2": 1,
+    "9.3.2": 2,
+    "9.3.3": 2,
+    "7.5.1": 3,
+    "7.5.2": 3,
+    "7.5.3": 3
+  },
+  "queries": 57,
+  "queries_by_target": {
+    "SP80053": 27,
+    "ISO27001": 30
+  },
+  "relation_types_present": []
+}

@@ -1,0 +1,17 @@
+{
+  "stage": "dense",
+  "env": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "sentence_transformers": "5.7.0",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.16.0",
+    "gpu": "Tesla T4"
+  },
+  "n_queries": 52,
+  "include_zeroshot": false,
+  "model": "BAAI/bge-m3",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "prefix": "",
+  "wall_time_s": 50.2
+}

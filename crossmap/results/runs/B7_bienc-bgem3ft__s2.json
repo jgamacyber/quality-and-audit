@@ -1,0 +1,81 @@
+{
+  "stage": "contrastive",
+  "env": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "sentence_transformers": "5.7.0",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.16.0",
+    "gpu": "Tesla T4"
+  },
+  "base": "BAAI/bge-m3",
+  "base_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "seed": 2,
+  "hyperparams": {
+    "base": "BAAI/bge-m3",
+    "base_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "short": "bgem3ft",
+    "epochs": 3,
+    "lr": 2e-05,
+    "warmup_ratio": 0.1,
+    "batch_size": 16,
+    "mini_batch_size": 8,
+    "hard_negatives": 1,
+    "hard_negative_pool": 10,
+    "max_seq_length": 256,
+    "optim": "adamw_bnb_8bit",
+    "gradient_checkpointing": true
+  },
+  "folds": [
+    {
+      "n_examples": 384,
+      "n_anchors": 128,
+      "train_s": 102.4,
+      "train_loss": 1.8977,
+      "steps": 72,
+      "seed": 2,
+      "fold": 0,
+      "held_out_pair": "AIRMF–ISO42001"
+    },
+    {
+      "n_examples": 493,
+      "n_anchors": 176,
+      "train_s": 131.2,
+      "train_loss": 1.7202,
+      "steps": 93,
+      "seed": 2,
+      "fold": 1,
+      "held_out_pair": "CIS81–CSF2"
+    },
+    {
+      "n_examples": 375,
+      "n_anchors": 148,
+      "train_s": 100.7,
+      "train_loss": 1.6295,
+      "steps": 72,
+      "seed": 2,
+      "fold": 2,
+      "held_out_pair": "CSF2–ISO27001"
+    },
+    {
+      "n_examples": 388,
+      "n_anchors": 168,
+      "train_s": 109.3,
+      "train_loss": 1.6969,
+      "steps": 75,
+      "seed": 2,
+      "fold": 3,
+      "held_out_pair": "CSF2–SP80053"
+    },
+    {
+      "n_examples": 464,
+      "n_anchors": 168,
+      "train_s": 124.0,
+      "train_loss": 1.7681,
+      "steps": 87,
+      "seed": 2,
+      "fold": 4,
+      "held_out_pair": "PF–SP80053"
+    }
+  ]
+}

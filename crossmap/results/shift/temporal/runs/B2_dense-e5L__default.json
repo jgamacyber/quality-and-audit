@@ -1,0 +1,17 @@
+{
+  "stage": "dense",
+  "env": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "sentence_transformers": "5.7.0",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.16.0",
+    "gpu": "Tesla T4"
+  },
+  "n_queries": 52,
+  "include_zeroshot": false,
+  "model": "intfloat/multilingual-e5-large",
+  "revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+  "prefix": "query: ",
+  "wall_time_s": 35.5
+}

@@ -1,0 +1,101 @@
+kind,query,pair,candidate,rank,n_pos,jaccard,two_hop,category
+FN,AIRMF::GOVERN 1.2|ISO42001,AIRMF–ISO42001,ISO42001::4.4,32,5,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,AIRMF::GOVERN 4.3|ISO42001,AIRMF–ISO42001,ISO42001::A.6.2.4,14,5,0.111,0,granularidade: requisito amplo (≥4 positivos)
+FN,AIRMF::GOVERN 4.3|ISO42001,AIRMF–ISO42001,ISO42001::A.8.2,18,5,0.033,0,granularidade: requisito amplo (≥4 positivos)
+FN,AIRMF::GOVERN 4.3|ISO42001,AIRMF–ISO42001,ISO42001::A.6.1.2,51,5,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,AIRMF::GOVERN 6.1|ISO42001,AIRMF–ISO42001,ISO42001::A.10.2,41,2,0.034,0,terminologia: pouca sobreposição lexical
+FN,AIRMF::GOVERN 6.2|ISO42001,AIRMF–ISO42001,ISO42001::A.10.2,48,2,0.0,0,terminologia: pouca sobreposição lexical
+FN,AIRMF::MANAGE 2.4|ISO42001,AIRMF–ISO42001,ISO42001::A.9.4,11,2,0.077,0,"outro (sobreposição lexical presente, ranking errado)"
+FN,AIRMF::MAP 1.1|ISO42001,AIRMF–ISO42001,ISO42001::A.5.2,35,4,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,AIRMF::MAP 4.1|ISO42001,AIRMF–ISO42001,ISO42001::4.1,12,4,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,AIRMF::MEASURE 1.3|ISO42001,AIRMF–ISO42001,ISO42001::A.5.4,18,4,0.031,0,granularidade: requisito amplo (≥4 positivos)
+FN,AIRMF::MEASURE 2.6|ISO42001,AIRMF–ISO42001,ISO42001::A.6.2.4,27,4,0.032,0,granularidade: requisito amplo (≥4 positivos)
+FN,AIRMF::MEASURE 2.7|ISO42001,AIRMF–ISO42001,ISO42001::A.6.1.2,46,3,0.031,0,terminologia: pouca sobreposição lexical
+FN,AIRMF::MEASURE 2.9|ISO42001,AIRMF–ISO42001,ISO42001::A.6.2.5,30,3,0.0,0,terminologia: pouca sobreposição lexical
+FN,AIRMF::MEASURE 2.9|ISO42001,AIRMF–ISO42001,ISO42001::A.7.5,25,3,0.0,0,terminologia: pouca sobreposição lexical
+FN,AIRMF::MEASURE 3.1|ISO42001,AIRMF–ISO42001,ISO42001::8.4,19,3,0.038,0,terminologia: pouca sobreposição lexical
+FN,AIRMF::MEASURE 3.3|ISO42001,AIRMF–ISO42001,ISO42001::A.8.2,11,2,0.067,0,"outro (sobreposição lexical presente, ranking errado)"
+FN,ISO42001::4.1|AIRMF,AIRMF–ISO42001,AIRMF::GOVERN 1.1,12,2,0.025,0,terminologia: pouca sobreposição lexical
+FN,ISO42001::4.4|AIRMF,AIRMF–ISO42001,AIRMF::GOVERN 1.2,14,2,0.0,0,terminologia: pouca sobreposição lexical
+FN,ISO42001::6.1.2|AIRMF,AIRMF–ISO42001,AIRMF::MEASURE 1.3,15,6,0.062,0,granularidade: requisito amplo (≥4 positivos)
+FN,ISO42001::6.1.4|AIRMF,AIRMF–ISO42001,AIRMF::MANAGE 1.3,37,2,0.028,0,terminologia: pouca sobreposição lexical
+FN,ISO42001::6.1.4|AIRMF,AIRMF–ISO42001,AIRMF::MAP 1.1,34,2,0.026,0,terminologia: pouca sobreposição lexical
+FN,ISO42001::9.1|AIRMF,AIRMF–ISO42001,AIRMF::GOVERN 2.1,11,1,0.056,0,"outro (sobreposição lexical presente, ranking errado)"
+FN,ISO42001::A.2.2|AIRMF,AIRMF–ISO42001,AIRMF::MAP 4.1,32,3,0.0,0,terminologia: pouca sobreposição lexical
+FN,ISO42001::A.6.1.2|AIRMF,AIRMF–ISO42001,AIRMF::GOVERN 4.3,37,3,0.0,0,terminologia: pouca sobreposição lexical
+FN,ISO42001::A.8.2|AIRMF,AIRMF–ISO42001,AIRMF::MAP 4.2,15,8,0.034,0,granularidade: requisito amplo (≥4 positivos)
+FN,ISO42001::A.9.4|AIRMF,AIRMF–ISO42001,AIRMF::MANAGE 1.1,26,3,0.0,0,terminologia: pouca sobreposição lexical
+FN,CSF2::GV.OV-01|ISO27001,CSF2–ISO27001,ISO27001::A.5.24,19,4,0.067,0,granularidade: requisito amplo (≥4 positivos)
+FN,CSF2::GV.OV-01|ISO27001,CSF2–ISO27001,ISO27001::A.5.1,13,4,0.065,0,granularidade: requisito amplo (≥4 positivos)
+FN,CSF2::GV.SC-10|ISO27001,CSF2–ISO27001,ISO27001::6.1.3,13,4,0.026,0,granularidade: requisito amplo (≥4 positivos)
+FN,CSF2::PR.DS-02|ISO27001,CSF2–ISO27001,ISO27001::4.2,53,8,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,CSF2::PR.DS-02|ISO27001,CSF2–ISO27001,ISO27001::A.8.2,37,8,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,ISO27001::5.2|CSF2,CSF2–ISO27001,CSF2::PR.DS-01,33,3,0.0,0,terminologia: pouca sobreposição lexical
+FN,ISO27001::9.3|CSF2,CSF2–ISO27001,CSF2::PR.PS-01,14,1,0.0,0,terminologia: pouca sobreposição lexical
+FN,ISO27001::A.5.15|CSF2,CSF2–ISO27001,CSF2::PR.DS-02,32,5,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,ISO27001::A.5.1|CSF2,CSF2–ISO27001,CSF2::GV.RM-03,38,7,0.029,0,granularidade: requisito amplo (≥4 positivos)
+FN,ISO27001::A.8.16|CSF2,CSF2–ISO27001,CSF2::DE.AE-03,48,5,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,CSF2::DE.AE-03|SP80053,CSF2–SP80053,SP80053::IR-8,28,5,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,CSF2::DE.CM-03|SP80053,CSF2–SP80053,SP80053::AC-2,39,2,0.0,0,terminologia: pouca sobreposição lexical
+FN,CSF2::GV.OV-01|SP80053,CSF2–SP80053,SP80053::SR-6,17,1,0.04,0,terminologia: pouca sobreposição lexical
+FN,CSF2::ID.IM-04|SP80053,CSF2–SP80053,SP80053::SR-2,19,4,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,SP80053::IR-6|CSF2,CSF2–SP80053,CSF2::RS.AN-07,36,5,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,SP80053::RA-3|CSF2,CSF2–SP80053,CSF2::GV.SC-10,44,4,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,SP80053::SC-7|CSF2,CSF2–SP80053,CSF2::PR.DS-01,17,4,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,SP80053::SI-3|CSF2,CSF2–SP80053,CSF2::PR.DS-02,13,2,0.0,0,terminologia: pouca sobreposição lexical
+FN,SP80053::SI-4|CSF2,CSF2–SP80053,CSF2::DE.AE-03,47,6,0.045,0,granularidade: requisito amplo (≥4 positivos)
+FN,PF::CT.DM-P4|SP80053,PF–SP80053,SP80053::CM-2,22,4,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,PF::CT.DM-P4|SP80053,PF–SP80053,SP80053::CM-6,11,4,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,PF::CT.DM-P4|SP80053,PF–SP80053,SP80053::AC-2,19,4,0.0,0,granularidade: requisito amplo (≥4 positivos)
+FN,PF::ID.DE-P5|SP80053,PF–SP80053,SP80053::SA-11,17,5,0.034,0,granularidade: requisito amplo (≥4 positivos)
+FN,SP80053::CM-3|PF,PF–SP80053,PF::CT.DM-P4,31,1,0.0,0,terminologia: pouca sobreposição lexical
+FP,AIRMF::GOVERN 1.1|ISO42001,AIRMF–ISO42001,ISO42001::A.6.2.2,1,4,0.1,0,proximidade: mesma família/cláusula de um positivo
+FP,AIRMF::GOVERN 5.1|ISO42001,AIRMF–ISO42001,ISO42001::6.1.4,1,2,0.0,0,outro
+FP,AIRMF::MANAGE 2.4|ISO42001,AIRMF–ISO42001,ISO42001::A.6.2.6,1,2,0.033,0,proximidade: mesma família/cláusula de um positivo
+FP,AIRMF::MANAGE 3.2|ISO42001,AIRMF–ISO42001,ISO42001::8.2,1,1,0.062,0,outro
+FP,AIRMF::MANAGE 4.1|ISO42001,AIRMF–ISO42001,ISO42001::9.1,1,2,0.16,0,terminologia: falso amigo (alta sobreposição lexical)
+FP,AIRMF::MAP 1.6|ISO42001,AIRMF–ISO42001,ISO42001::6.1.4,1,3,0.029,0,outro
+FP,AIRMF::MAP 3.5|ISO42001,AIRMF–ISO42001,ISO42001::A.9.2,1,1,0.2,0,proximidade: mesma família/cláusula de um positivo
+FP,AIRMF::MEASURE 2.10|ISO42001,AIRMF–ISO42001,ISO42001::A.5.4,1,1,0.067,0,proximidade: mesma família/cláusula de um positivo
+FP,AIRMF::MEASURE 2.3|ISO42001,AIRMF–ISO42001,ISO42001::A.6.2.4,1,2,0.318,0,proximidade: mesma família/cláusula de um positivo
+FP,AIRMF::MEASURE 3.1|ISO42001,AIRMF–ISO42001,ISO42001::9.1,1,3,0.067,0,outro
+FP,ISO42001::4.1|AIRMF,AIRMF–ISO42001,AIRMF::GOVERN 2.1,1,2,0.023,0,proximidade: mesma família/cláusula de um positivo
+FP,ISO42001::4.4|AIRMF,AIRMF–ISO42001,AIRMF::GOVERN 1.5,1,2,0.12,0,proximidade: mesma família/cláusula de um positivo
+FP,ISO42001::5.2|AIRMF,AIRMF–ISO42001,AIRMF::GOVERN 1.5,1,2,0.031,0,proximidade: mesma família/cláusula de um positivo
+FP,ISO42001::6.1.1|AIRMF,AIRMF–ISO42001,AIRMF::MAP 1.1,1,4,0.125,0,outro
+FP,ISO42001::6.1.3|AIRMF,AIRMF–ISO42001,AIRMF::MANAGE 1.4,1,3,0.097,0,proximidade: mesma família/cláusula de um positivo
+FP,ISO42001::6.2|AIRMF,AIRMF–ISO42001,AIRMF::GOVERN 1.5,1,1,0.048,0,proximidade: mesma família/cláusula de um positivo
+FP,ISO42001::7.3|AIRMF,AIRMF–ISO42001,AIRMF::GOVERN 1.2,1,1,0.034,0,proximidade: mesma família/cláusula de um positivo
+FP,ISO42001::8.2|AIRMF,AIRMF–ISO42001,AIRMF::MANAGE 3.2,1,3,0.062,0,outro
+FP,ISO42001::8.3|AIRMF,AIRMF–ISO42001,AIRMF::MANAGE 4.3,1,1,0.037,0,outro
+FP,ISO42001::8.4|AIRMF,AIRMF–ISO42001,AIRMF::MAP 5.1,1,2,0.074,0,outro
+FP,ISO42001::A.2.2|AIRMF,AIRMF–ISO42001,AIRMF::MEASURE 2.9,1,3,0.0,0,outro
+FP,ISO42001::A.3.2|AIRMF,AIRMF–ISO42001,AIRMF::GOVERN 3.2,1,2,0.129,0,proximidade: mesma família/cláusula de um positivo
+FP,ISO42001::A.6.2.4|AIRMF,AIRMF–ISO42001,AIRMF::MEASURE 2.3,1,3,0.318,0,proximidade: mesma família/cláusula de um positivo
+FP,ISO42001::A.9.4|AIRMF,AIRMF–ISO42001,AIRMF::MAP 1.1,1,3,0.034,0,proximidade: mesma família/cláusula de um positivo
+FP,CIS81::13.1|CSF2,CIS81–CSF2,CSF2::DE.AE-03,1,1,0.105,0,proximidade: mesma família/cláusula de um positivo
+FP,CSF2::ID.AM-02|CIS81,CIS81–CSF2,CIS81::15.1,1,1,0.053,0,outro
+FP,CSF2::DE.CM-09|ISO27001,CSF2–ISO27001,ISO27001::9.1,1,1,0.033,0,outro
+FP,CSF2::GV.OC-01|ISO27001,CSF2–ISO27001,ISO27001::A.5.7,1,4,0.0,0,outro
+FP,CSF2::GV.RM-02|ISO27001,CSF2–ISO27001,ISO27001::5.1,1,2,0.121,0,outro
+FP,CSF2::GV.RR-01|ISO27001,CSF2–ISO27001,ISO27001::5.1,1,1,0.077,0,outro
+FP,CSF2::GV.SC-10|ISO27001,CSF2–ISO27001,ISO27001::A.6.5,1,4,0.172,0,proximidade: mesma família/cláusula de um positivo
+FP,CSF2::ID.AM-03|ISO27001,CSF2–ISO27001,ISO27001::4.3,1,1,0.059,0,outro
+FP,CSF2::PR.DS-01|ISO27001,CSF2–ISO27001,ISO27001::A.8.24,1,12,0.16,0,proximidade: mesma família/cláusula de um positivo
+FP,ISO27001::A.6.5|CSF2,CSF2–ISO27001,CSF2::GV.SC-10,1,3,0.172,0,proximidade: mesma família/cláusula de um positivo
+FP,ISO27001::A.8.7|CSF2,CSF2–ISO27001,CSF2::DE.CM-09,1,1,0.04,0,outro
+FP,CSF2::DE.AE-08|SP80053,CSF2–SP80053,SP80053::IR-6,1,2,0.15,0,proximidade: mesma família/cláusula de um positivo
+FP,CSF2::GV.RM-03|SP80053,CSF2–SP80053,SP80053::RA-3,1,1,0.033,0,outro
+FP,CSF2::GV.SC-04|SP80053,CSF2–SP80053,SP80053::SR-2,1,2,0.056,0,proximidade: mesma família/cláusula de um positivo
+FP,CSF2::GV.SC-08|SP80053,CSF2–SP80053,SP80053::IR-8,1,2,0.12,0,outro
+FP,CSF2::GV.SC-10|SP80053,CSF2–SP80053,SP80053::PS-4,1,5,0.115,0,outro
+FP,CSF2::RC.CO-03|SP80053,CSF2–SP80053,SP80053::CP-2,1,2,0.074,0,outro
+FP,SP80053::AU-11|CSF2,CSF2–SP80053,CSF2::RS.AN-07,1,1,0.0,0,outro
+FP,SP80053::AU-6|CSF2,CSF2–SP80053,CSF2::ID.RA-01,1,2,0.0,0,outro
+FP,PF::CT.DM-P4|SP80053,PF–SP80053,SP80053::CP-9,1,4,0.1,0,outro
+FP,PF::GV.PO-P3|SP80053,PF–SP80053,SP80053::IR-8,1,1,0.038,0,outro
+FP,PF::ID.DE-P5|SP80053,PF–SP80053,SP80053::SR-6,1,5,0.083,0,outro
+FP,SP80053::CA-7|PF,PF–SP80053,PF::CT.DM-P8,1,3,0.0,0,outro
+FP,SP80053::CM-3|PF,PF–SP80053,PF::GV.MT-P3,1,1,0.042,0,outro
+FP,SP80053::CM-6|PF,PF–SP80053,PF::GV.MT-P3,1,1,0.042,0,outro
+FP,SP80053::SA-9|PF,PF–SP80053,PF::ID.DE-P2,1,1,0.0,0,proximidade: mesma família/cláusula de um positivo

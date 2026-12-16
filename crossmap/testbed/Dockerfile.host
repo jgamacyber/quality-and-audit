@@ -1,0 +1,19 @@
+# Host endurecido do testbed (Fase 5). Base local (crossmap/u2204:base ou u2004:base, ver bootstrap/), sem rede no build.
+ARG BASE
+FROM ${BASE}
+ARG REL
+ARG DS
+ARG ROLE=generic
+ENV DEBIAN_FRONTEND=noninteractive
+COPY debs/${REL}-scap/ /tmp/debs-scap/
+RUN dpkg -i /tmp/debs-scap/*.deb > /var/log/scap_install.log 2>&1 && rm -rf /tmp/debs-scap
+COPY debs/ /tmp/debs-all/
+RUN if [ "$ROLE" != "generic" ]; then dpkg -i /tmp/debs-all/${REL}-slurm/*.deb > /var/log/slurm_install.log 2>&1 || (apt-get -f install -y --no-download >> /var/log/slurm_install.log 2>&1); fi; rm -rf /tmp/debs-all
+COPY ssg/${DS} /opt/ssg/ds.xml
+COPY fix_cis_l1_${REL}.sh /opt/cis/fix.sh
+# endurecimento pelo perfil CIS Level 1 Server do SSG; regras que exigem rede/kernel falham e ficam no log
+RUN bash /opt/cis/fix.sh > /var/log/cis_fix.log 2>&1; echo "fix_rc=$?" >> /var/log/cis_fix.log
+COPY hpc/ /opt/hpc/
+RUN if [ "$ROLE" != "generic" ]; then bash /opt/hpc/setup.sh "$ROLE"; fi
+LABEL org.crossmap.role=${ROLE} org.crossmap.rel=${REL}
+CMD ["sleep", "infinity"]

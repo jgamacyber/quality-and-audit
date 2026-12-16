@@ -1,0 +1,42 @@
+{
+  "stage": "llm",
+  "env": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "sentence_transformers": "5.7.0",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.16.0",
+    "gpu": "Tesla T4"
+  },
+  "n_queries": 303,
+  "include_zeroshot": false,
+  "pool_size_mean": 24.41,
+  "model": "microsoft/Phi-3.5-mini-instruct",
+  "revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "mode": "zeroshot",
+  "n_prompts": 7395,
+  "n_model_calls": 7316,
+  "n_cached": 79,
+  "option_token_ids": {
+    "1": [
+      29896
+    ],
+    "0": [
+      29900
+    ]
+  },
+  "attn_implementation": "eager",
+  "scoring": "v4-logodds",
+  "option_mass_scope": "all",
+  "option_mass": {
+    "mean": 1.0,
+    "min": 0.9999953508377075,
+    "share_below_0.5": 0.0,
+    "n": 7395
+  },
+  "prompt_template": "prompts/relevance_v1.txt",
+  "prompt_sha256": "2cd2759ef9ea4a1fc155827c588689233632aabacef7b4a7af026062ce8d397c",
+  "wall_time_s": 3568.4,
+  "emissions_kg_co2eq": 0.03866941616622073,
+  "energy_kwh": 0.07779157932410777
+}

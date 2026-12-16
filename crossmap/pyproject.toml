@@ -1,0 +1,47 @@
+[project]
+name = "crossmap"
+version = "1.0.0"
+description = "Conformal crosswalks between security standards: coverage guarantees, cost-aware deferral and evidence verification with local language models"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = { text = "MIT" }
+authors = [
+  { name = "Rômulo Ferreira dos Santos" },
+  { name = "Jaime de Melo Gama da Silva" },
+  { name = "Beatriz Chieffi Failla D'Addea" },
+  { name = "Pietro Giacomin Conte" },
+  { name = "Tarik César Oliveira e Alves" },
+]
+dependencies = [
+  "scipy>=1.13",
+  "scikit-learn>=1.5",
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "pyyaml>=6.0",
+  "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+# Fase 3+ (baselines e LLMs locais). Instalados só quando a fase começar, para manter o lock enxuto.
+ml = [
+  "scipy>=1.13",
+  "scikit-learn>=1.5",
+  "matplotlib>=3.8",
+  "rank-bm25>=0.2.2",
+  "sentence-transformers>=3.0",
+  "statsmodels>=0.14",
+  "codecarbon>=2.5",
+]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/crossmap"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,10 @@
+{
+  "n_examples": 464,
+  "n_anchors": 168,
+  "train_s": 123.5,
+  "train_loss": 1.7657,
+  "steps": 87,
+  "seed": 0,
+  "fold": 4,
+  "held_out_pair": "PF–SP80053"
+}

@@ -1,0 +1,14 @@
+scopus_id	ano	titulo	fonte	decisao_titulo	motivo
+105051156811	2026	From obligation to enforcement: mapping EU AI act and CRA cybersecurity requirements to technical controls for LLM-based autonomous agents	Int. J. Inf. Secur.	incluir	mapeamento requisito regulatório -> controle técnico
+105038318917	2026	AskCMMC.ai for AI-Driven CMMC 2.0 Compliance Automation	conf.	incluir	automação de conformidade com LLM (CMMC/800-171)
+105047327258	2026	Semantic Policy Regulation Mapping for IoT Cybersecurity Compliance	IEEE conf.	incluir	mapeamento semântico política–regulação
+105021647823	2026	Scalable automation for IoT cybersecurity compliance: Ontology-driven reasoning for real-time assessment	Computers & Security 161:104711	incluir	conformidade por ontologia + avaliação técnica (alternativa simbólica)
+85218064800	2024	Automated Knowledge Framework for IoT Cybersecurity Compliance	IEEE conf.	incluir	mesmo grupo do anterior — mapeamento IoT
+105046234528	2026	An Automated Configuration Verification Framework for Substation Equipment Based on Security Baseline Compliance	conf.	incluir	verificação de configuração por baseline (H4)
+105057938914	2026	Grounding ML and LLM-Based Risk Inference in a Shared SHACL Knowledge Layer: An NFCRM-1:2025 Case Study	IEEE Access	talvez	grafo de conhecimento para risco/controles
+105037224712	2026	Hybrid ML-LLM Pipeline for Non-Governance IT Audits	book chapter	talvez	auditoria de TI com LLM
+105012117001	2025	Feature Extraction and Compliance Classification of Text Files Using Large Language Models	IEEE TCSS	talvez	classificação de conformidade de textos
+105058360470	2026	Auditing LLM Red-Teaming Reports: A Vendor-Agnostic Benchmarking Framework	ISSE	excluir	auditoria de modelos, não de controles
+105032742731	2026	RAG LLM for AWS Cloud Threat Detection: CloudTrail MITRE ATT&CK Mapping	CMC	excluir	mapeamento para ATT&CK
+DUPLICADOS	—	105055618743; 105046110774; 105037445927; 105047772667; 105058101517; 105055683880; 105014516369; 105003780776	—	duplicado de S1	—
+OUTROS	—	80 registros restantes	—	excluir	governança geral de IA, privacidade, saúde, educação, anais, ameaças/ATT&CK etc.

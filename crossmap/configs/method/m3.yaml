@@ -1,0 +1,21 @@
+# M3 — encaminhamento ao auditor por custo (Fase 4c). Escrito ANTES de qualquer execução no teste.
+# v2 (antes do teste): na v1 o auditor revisava a consulta inteira (c_rev por consulta); na validação interna a regra
+# degenerava em "encaminhar tudo" (custo de validação igual ao da revisão integral na célula central), porque errar um
+# único positivo já custa r_FN = 5 > c_rev. A unidade de revisão passa a ser o PAR candidato (c_rev por par), que é
+# como um auditor confere um crosswalk; a granularidade por consulta fica como análise secundária. Ver STATE.md.
+source: B5_llm-granite8b__default        # mesma fonte do M1 (escolhida só na validação, Fase 4a)
+calibration_split: calibration
+alpha_set: 0.10                          # conjunto conforme (scp) usado pelas variantes m3c / m3pc
+r_fn: [1, 2, 5, 10, 20]                  # c_FN / c_rev
+r_fp: [0.5, 1, 2, 5]                     # c_FP / c_rev
+central: [5, 2]                          # célula central do pré-registro (r_FN, r_FP)
+granularity: pair
+policies: [m3p, m3pk, m3pc, human_p, threshold_p, maxconf_p, l2d_p]
+primary_candidates: [m3p, m3pk, m3pc]
+secondary_query_policies: [m3, m3c, human, threshold, maxconf, l2d]
+# Regra de escolha da variante primária (validação interna = leave-one-pair-out dentro da calibração de cada fold):
+# menor custo médio de validação na célula central; empate (diferença relativa < 0,5%) -> a primeira da lista.
+# v3 (antes do teste): acrescentada m3pk (margem kappa escolhida na calibração), porque na validação a regra de
+# Bayes pura (m3p) perdeu para comparadores ajustados (maxconf_p, l2d_p) por erro de calibração sob mudança de norma.
+bootstrap: 10000
+h3_cell_share: 0.70

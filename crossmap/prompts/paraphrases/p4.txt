@@ -1,0 +1,14 @@
+Considere o trabalho de um auditor sênior que precisa evitar coletar a mesma evidência duas vezes em uma auditoria de várias normas.
+
+[REQUISITO 1] Norma: {norm_a}
+Identificador: {id_a}
+{text_a}
+
+[REQUISITO 2] Norma: {norm_b}
+Identificador: {id_b}
+{text_b}
+{examples}
+Pergunta: esse auditor poderia reutilizar, total ou parcialmente, a evidência de um requisito para avaliar o outro, porque as exigências se sobrepõem de forma relevante?
+Responda apenas com um dígito:
+1 = sim, há sobreposição relevante
+0 = não há sobreposição relevante

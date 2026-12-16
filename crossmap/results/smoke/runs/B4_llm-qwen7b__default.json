@@ -1,0 +1,25 @@
+{
+  "stage": "llm",
+  "env": {
+    "torch": null,
+    "transformers": null,
+    "sentence_transformers": null,
+    "bitsandbytes": null,
+    "accelerate": null,
+    "gpu": null
+  },
+  "n_queries": 3,
+  "include_zeroshot": false,
+  "pool_size_mean": 20.0,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "fakesha0123456789",
+  "mode": "zeroshot",
+  "n_prompts": 60,
+  "n_model_calls": 60,
+  "n_cached": 0,
+  "option_token_ids": {},
+  "attn_implementation": "sdpa",
+  "prompt_template": "prompts/relevance_v1.txt",
+  "prompt_sha256": "2cd2759ef9ea4a1fc155827c588689233632aabacef7b4a7af026062ce8d397c",
+  "wall_time_s": 0.0
+}

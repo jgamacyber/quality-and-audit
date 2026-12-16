@@ -1,0 +1,16 @@
+run,model,n_queries,n_prompts,wall_h,energy_kwh,co2_kg,gpu_s_per_query,wh_per_query
+graph/B2_dense-bgem3__default,BAAI/bge-m3,816,,0.0021,nan,nan,0.0094,nan
+graph/B2_dense-e5L__default,intfloat/multilingual-e5-large,816,,0.0036,nan,nan,0.0159,nan
+graph/B4_llm-granite8b__default,ibm-granite/granite-3.3-8b-instruct,816,19937,1.7711,0.14,0.0232,7.8135,0.1716
+B2_dense-bgem3__default,BAAI/bge-m3,303,,0.0034,nan,nan,0.0406,nan
+B2_dense-e5L__default,intfloat/multilingual-e5-large,303,,0.0036,nan,nan,0.0422,nan
+B3_rerank-bgerr__default,BAAI/bge-reranker-v2-m3,303,,0.0446,0.0034,0.0006,0.5304,0.0113
+B4_llm-granite8b__default,ibm-granite/granite-3.3-8b-instruct,303,7395,0.9069,0.0705,0.0117,10.7752,0.2325
+B4_llm-phi35mini__default,microsoft/Phi-3.5-mini-instruct,303,7395,0.9912,0.0778,0.0387,11.7769,0.2567
+B4_llm-qwen7b__default,Qwen/Qwen2.5-7B-Instruct,303,7395,0.5298,0.0429,0.0071,6.2944,0.1417
+B5_llm-granite8b__default,ibm-granite/granite-3.3-8b-instruct,303,7395,1.1199,0.0863,0.0252,13.3056,0.2847
+B5_llm-phi35mini__default,microsoft/Phi-3.5-mini-instruct,303,7395,0.9664,0.0768,0.0221,11.4818,0.2535
+B5_llm-qwen7b__default,Qwen/Qwen2.5-7B-Instruct,303,7395,0.8789,0.0717,0.0119,10.4419,0.2367
+B6_llm-granite8b__default,ibm-granite/granite-3.3-8b-instruct,303,7395,0.9866,0.0784,0.0229,11.7218,0.2586
+B6_llm-phi35mini__default,microsoft/Phi-3.5-mini-instruct,303,7395,1.0586,0.0842,0.0242,12.5779,0.2778
+B6_llm-qwen7b__default,Qwen/Qwen2.5-7B-Instruct,303,7395,0.4455,0.036,0.006,5.2931,0.1187

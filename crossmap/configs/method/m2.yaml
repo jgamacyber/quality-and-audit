@@ -1,0 +1,23 @@
+# M2 — consistência de ciclo (Fase 4d). Escrito ANTES de qualquer execução no teste.
+source_file: B4_llm-granite8b__default.csv     # results/graph/ (Fase 4b): Granite zero-shot (B4 = modo zeroshot)
+select_metric: MAP@10                          # escolha de hiperparâmetros na validação interna
+t_grid: [0.1, 0.15, 0.2, 0.25, 0.3, 0.4, 0.5]  # limiar de F1, escolhido na calibração de cada fold
+soft:
+  lam: [0.25, 0.5, 1.0, 2.0]
+  iters: [1, 2, 3]
+# v2 (antes do teste): na validação com o Granite a versão suave v1 desabou (MAP@10 interno 0,10–0,27 contra 0,625
+# sem M2): misturava probabilidades de arestas diferentes em escala absoluta (requisitos "hub" com p≈1 dominam os
+# caminhos) e tratava evidência ausente como zero. A v2 ("softr") usa percentis dentro da consulta e ignora evidência
+# ausente. A v1 continua na validação só como registro; H2 compara softr e ILP. Ver STATE.md.
+softr:
+  lam: [0.1, 0.25, 0.5, 1.0]
+  iters: [1, 2]
+versions: [softr, ilp]
+ilp:
+  t: [0.2, 0.3, 0.5]
+  mu: [0.5, 1.0, 2.0]
+  topk: [5]
+  time_limit: 120
+seeds: [0, 1, 2, 3, 4]                         # seeds de desempate no ranking
+# H2: Wilcoxon pareado por consulta (com vs sem M2) em MAP@10 e F1, Holm sobre {soft, ilp} × {MAP@10, F1};
+# folds com o par fora do grafo (AIRMF–ISO42001) ficam de fora e são reportados à parte.

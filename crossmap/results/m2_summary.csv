@@ -1,0 +1,7 @@
+variant,metric,mean,n
+none,MAP@10,0.51629,279
+none,F1,0.29411,279
+softr,MAP@10,0.53569,279
+softr,F1,0.20588,279
+ilp,MAP@10,0.50805,279
+ilp,F1,0.29439,279

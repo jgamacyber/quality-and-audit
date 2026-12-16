@@ -1,0 +1,71 @@
+{
+  "edges_by_source": {
+    "airmf_to_42001_fdis": 277,
+    "csf11_to_80053": 495,
+    "csf2_refs": 1458,
+    "csf_transition": 154,
+    "olir_csf11_csf2": 185,
+    "pf_to_80053": 467
+  },
+  "edges_by_norm_pair": {
+    "AIRMF->ISO42001": 277,
+    "CSF11->CSF2": 154,
+    "CSF11->SP80053": 495,
+    "CSF2->CIS81": 62,
+    "CSF2->CSF11": 370,
+    "CSF2->ISO27001": 468,
+    "CSF2->SP80053": 743,
+    "PF->SP80053": 467
+  },
+  "airmf_42001_anomalies": [
+    {
+      "src": "Govern 2.1",
+      "id_as_written": "7..2",
+      "label": "Competence",
+      "fix": "7.2"
+    },
+    {
+      "src": "Govern 3.2",
+      "id_as_written": "B.3.2",
+      "label": "Management review inputs",
+      "majority_label": "ai roles and responsibilities"
+    },
+    {
+      "src": "Map 1.4",
+      "id_as_written": "B.2.2",
+      "label": "Customers",
+      "majority_label": "ai policy"
+    },
+    {
+      "src": "Map 1.5",
+      "id_as_written": "6.1.1",
+      "label": "Objective",
+      "majority_label": "general"
+    }
+  ],
+  "csf2_refs_unparseable": [
+    {
+      "src": "GV.OC-03",
+      "reference": "SP 800-53 Rev 5.2.0: PT"
+    },
+    {
+      "src": "PR.IR-03",
+      "reference": "SP 800-53 Rev 5.2.0: CP"
+    },
+    {
+      "src": "PR.IR-03",
+      "reference": "SP 800-53 Rev 5.2.0: IR"
+    },
+    {
+      "explicit_none_or_empty": {
+        "(vazio)": 3,
+        "None": 75,
+        "All applicable controls": 1
+      }
+    }
+  ],
+  "notes": [
+    "csf2.xlsx não traz o tipo de relação OLIR (subset/equal/...): todas as arestas são 'related'.",
+    "Crosswalk AI RMF -> 42001 baseado na FDIS; Anexo B normalizado para Anexo A."
+  ]
+}

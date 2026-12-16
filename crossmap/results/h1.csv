@@ -1,0 +1,4 @@
+source,variant,alpha,target,coverage,comparator,coverage_topk,norms_ok_share,n_norms,coverage_ok,norms_ok,size,size_topk,size_diff_median,wilcoxon_p,smaller_than_topk
+B5_llm-granite8b__default,scp,0.05,0.95,0.9769,topk,0.9637,1.0,7,True,True,42.7294,43.7294,-1.0,0.0004,True
+B5_llm-granite8b__default,scp,0.1,0.9,0.9175,topk,0.901,0.8571,7,True,True,36.2838,37.8548,-3.0,0.0029,True
+B5_llm-granite8b__default,scp,0.2,0.8,0.7855,topk,0.8053,0.5714,7,True,False,27.0825,30.3993,-4.0,0.0,True

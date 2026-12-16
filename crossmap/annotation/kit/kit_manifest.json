@@ -1,0 +1,19 @@
+{
+ "items": {
+  "T1": 240,
+  "T2": 300,
+  "T3": 150
+ },
+ "strata": {
+  "T1:b0_indicative": 40,
+  "T1:lexical_top": 150,
+  "T1:open_transitive_path": 27,
+  "T1:random_negative_candidate": 23,
+  "T2:set_in_gold_control": 60,
+  "T2:set_not_in_gold": 240,
+  "T3:judge_right": 65,
+  "T3:judge_wrong": 65,
+  "T3:log_oscap_disagreement": 20
+ },
+ "seed": 20261213
+}

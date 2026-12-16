@@ -1,0 +1,8 @@
+id	titulo	decisao_titulo	motivo
+IEEE-1	NLP-based Decision-Support Framework for GRC: Policy–Control Mapping, Confidence Flagging and Explainability	incluir	mapeamento política–controle com sinalização por confiança — concorrente direto de M1/M3
+IEEE-2	Automated AI Compliance Assessment Using a Compliance-as-Code Control-Mapping Framework	incluir	mapeamento de controles como código
+IEEE-3	Automatic Association of Cloud Security Controls and Quantifiable Metrics for Certification	incluir	associação automática controle–métrica (certificação de nuvem)
+IEEE-4	AI-Driven Zero Trust Gap Assessment and Remediation Advisor for Enterprise Cloud Environments	talvez	análise de lacunas
+IEEE-5	ChangeGuard-AI: Control-Aware Generative Review of Security Infrastructure Changes	talvez	revisão ciente de controles
+IEEE-6	QLoRA-Fusion-Based LLM Framework for Automated Vulnerability-Weakness Mapping in Industrial Control Systems	talvez	mapeamento CVE–CWE (taxonomias, não normas)
+IEEE-7	Security and Reliability of AI-Generated C++ Code: A Static Analysis Study Aligned With Saudi NCA Essential Cybersecurity Controls	excluir	alinhamento a controles, mas tema é geração de código

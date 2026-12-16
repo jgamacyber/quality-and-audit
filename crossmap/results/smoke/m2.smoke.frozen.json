@@ -1,0 +1,14 @@
+{
+  "config_sha256": "1e28a17aa95642f54e4e895ef8c0b57a1cfea6b9e77ded32f3e734826e546e30",
+  "chosen": {
+    "soft": "soft_lam1.0_iters1",
+    "ilp": "ilp_t0.3_mu1.0_topk5"
+  },
+  "validation_mean": {
+    "none": 0.5907571472412207,
+    "soft_lam0.5_iters1": 0.6082328829441942,
+    "soft_lam1.0_iters1": 0.6126181616868716,
+    "ilp_t0.3_mu1.0_topk5": 0.5954975429163992
+  },
+  "rule": "maior MAP@10 médio na validação interna, por versão"
+}

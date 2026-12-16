@@ -1,0 +1,5 @@
+variant,metric,delta,p,n,p_holm,significant
+softr,MAP@10,0.01939,0.05158,279,0.15475,False
+softr,F1,-0.08823,0.05615,279,0.15475,False
+ilp,MAP@10,-0.00824,0.00051,279,0.00205,False
+ilp,F1,0.00028,0.99966,279,0.99966,False

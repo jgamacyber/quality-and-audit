@@ -1,0 +1,74 @@
+# Fase 3 — configuração dos baselines que rodam na GPU (Colab, NVIDIA Tesla T4, 16 GB, sem bf16).
+# As revisões exatas dos checkpoints são resolvidas na primeira execução e gravadas em
+# results/runs/*.json; depois devem ser copiadas para cá (campo revision) para congelar.
+# Nenhum modelo da lista exige token: o login no Hugging Face é opcional (só aumenta o limite de download).
+
+cache_dir: /content/drive/MyDrive/crossmap_cache     # cache de respostas e embeddings (retomável)
+topk_rerank: 20          # LLMs e reranker reavaliam os 20 primeiros do melhor denso (escolhido na validação)
+batch_size: 8
+max_input_tokens: 1536
+include_zeroshot: false  # consultas zero-shot só depois da rotulagem humana (economiza GPU)
+
+dense:                    # B2
+  - name: intfloat/multilingual-e5-large
+    short: e5L
+    prefix: "query: "     # tarefa simétrica: mesmo prefixo nos dois lados, como recomenda o e5
+    revision: 3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3   # congelada a partir de results/runs (2026-12-12)
+  - name: BAAI/bge-m3
+    short: bgem3
+    prefix: ""
+    revision: 5617a9f61b028005a4858fdac845db406aefb181   # congelada a partir de results/runs (2026-12-12)
+
+reranker:                 # B3
+  name: BAAI/bge-reranker-v2-m3
+  short: bgerr
+  revision: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e   # congelada a partir de results/runs (2026-12-12)
+
+llms:                     # B4 (zero-shot) para os 3; B5 (few-shot) e B6 (contexto oficial): ver regra a priori no STATE.md
+  # Três famílias distintas, todas sem acesso condicionado (não exigem token do Hugging Face),
+  # com português entre os idiomas suportados. Verificado nas páginas dos modelos em 12/12/2026.
+  - name: Qwen/Qwen2.5-7B-Instruct          # Apache-2.0, 7,6B
+    short: qwen7b
+    revision: a09a35458c702b33eeacc393d103063234e8bc28   # congelada a partir de results/runs (2026-12-12)
+    attn_implementation: sdpa
+  - name: ibm-granite/granite-3.3-8b-instruct   # Apache-2.0, 8B
+    short: granite8b
+    revision: 51dd4bc2ade4059a6bd87649d68aa11e4fb2529b   # congelada a partir de results/runs (2026-12-12)
+    attn_implementation: sdpa
+  - name: microsoft/Phi-3.5-mini-instruct   # MIT, 3,8B; o cartão recomenda atenção "eager" em GPUs sem flash attention (T4)
+    short: phi35mini
+    revision: 2fe192450127e6a83f7441aef6e3ca586c338b77   # congelada a partir de results/runs (2026-12-12)
+    attn_implementation: eager
+    scoring: v4-logodds          # v2 inválida (token '▁'); v3 válida mas saturava em p=1,0 (empates no topo); v4 = log-odds fp32
+
+quantization:
+  load_in_4bit: true
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_compute_dtype: float16    # T4 não tem bfloat16
+  bnb_4bit_use_double_quant: true
+
+fewshot:
+  k_pos: 2
+  k_neg: 2
+  seed: 20261212
+prompt_template: prompts/relevance_v1.txt
+
+contrastive:              # B7 — bi-encoder ajustado por aprendizado contrastivo (Fase 3b)
+  # Base escolhida só com train_val: bge-m3 tem o maior MAP@10 médio de train_val entre os densos
+  # (0,498 vs 0,486 do e5L; vence em 4 de 5 folds). Hiperparâmetros fixados a priori, sem busca.
+  base: BAAI/bge-m3
+  base_revision: 5617a9f61b028005a4858fdac845db406aefb181
+  short: bgem3ft
+  train_seeds: [0, 1, 2]      # 3 treinos por fold; métricas = média sobre os treinos (± dp)
+  epochs: 3
+  lr: 2.0e-5
+  warmup_ratio: 0.1
+  batch_size: 16              # perda MNRL com negativos in-batch, sem duplicatas no lote
+  mini_batch_size: 8          # CachedMNRL (GradCache): memória de lote 8, gradiente de lote 16
+  hard_negatives: 1           # por par (âncora, positivo), entre os top-10 não positivos do bge-m3 base
+  hard_negative_pool: 10
+  max_seq_length: 256
+  optim: adamw_bnb_8bit       # cabe na T4 junto com gradient checkpointing
+  gradient_checkpointing: true
+  # Treino só com consultas do train_val do fold (calibração e teste ficam de fora); o modelo de cada fold
+  # pontua só as consultas de calibração e de teste daquele fold. Modelos não são salvos (só as predições).

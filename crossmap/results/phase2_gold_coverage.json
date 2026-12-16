@@ -1,0 +1,82 @@
+{
+  "gold_pairs": {
+    "strict": 350,
+    "expanded": 494
+  },
+  "coverage": {
+    "strict": {
+      "AIRMF": {
+        "linked": 39,
+        "total": 40
+      },
+      "CIS81": {
+        "linked": 15,
+        "total": 38
+      },
+      "CSF2": {
+        "linked": 48,
+        "total": 49
+      },
+      "ISO27001": {
+        "linked": 40,
+        "total": 57
+      },
+      "ISO42001": {
+        "linked": 42,
+        "total": 51
+      },
+      "PF": {
+        "linked": 16,
+        "total": 34
+      },
+      "SP80053": {
+        "linked": 33,
+        "total": 44
+      }
+    },
+    "expanded": {
+      "AIRMF": {
+        "linked": 39,
+        "total": 40
+      },
+      "CIS81": {
+        "linked": 15,
+        "total": 38
+      },
+      "CSF2": {
+        "linked": 49,
+        "total": 49
+      },
+      "ISO27001": {
+        "linked": 41,
+        "total": 57
+      },
+      "ISO42001": {
+        "linked": 42,
+        "total": 51
+      },
+      "PF": {
+        "linked": 17,
+        "total": 34
+      },
+      "SP80053": {
+        "linked": 40,
+        "total": 44
+      }
+    }
+  },
+  "b0_micro_strict": {
+    "precision": 0.656,
+    "recall": 0.169,
+    "tp": 59,
+    "b0": 90,
+    "gold": 350
+  },
+  "b0_micro_expanded": {
+    "precision": 0.67,
+    "recall": 0.123,
+    "tp": 61,
+    "b0": 91,
+    "gold": 494
+  }
+}

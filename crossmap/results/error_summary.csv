@@ -1,0 +1,7 @@
+kind,category,n,share_within_kind,population_errors
+FN,granularidade: requisito amplo (≥4 positivos),28,0.56,219
+FN,"outro (sobreposição lexical presente, ranking errado)",3,0.06,219
+FN,terminologia: pouca sobreposição lexical,19,0.38,219
+FP,outro,28,0.56,121
+FP,proximidade: mesma família/cláusula de um positivo,21,0.42,121
+FP,terminologia: falso amigo (alta sobreposição lexical),1,0.02,121

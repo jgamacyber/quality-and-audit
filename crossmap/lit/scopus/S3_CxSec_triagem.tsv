@@ -1,0 +1,12 @@
+scopus_id	ano	titulo	fonte	decisao_titulo	motivo
+105057990554	2026	Risk-Controlled Applicability Set Retrieval for Regulation-Grounded Construction-Site Visual Screening	—	incluir	controle de risco conformal sobre conjuntos de normas recuperadas — precedente mais próximo de M1
+105050461065	2027	Adaptive alert prioritisation in security operations centres via learning to defer with human feedback	—	incluir	learning-to-defer em segurança (M3); veio da S3 v1
+105056303593	2026	An Auditable Review-Referral Framework for Public PE Malware Scores at Software Supply-Chain Gates	—	incluir	encaminhamento para revisão humana auditável (M3)
+105055329138	2027	Knowing when to Defer: A Risk-Calibrated Deferral Policy for Agentic AI in Financial Decision-Making	—	incluir	deferência calibrada por risco (M3); veio da S3 v1
+105055464063	2026	Closed-World Trustworthy Copilots for Legal and Regulatory Text	—	talvez	abstenção em texto regulatório; veio da S3 v1
+105007969602	2025	Conformal prediction for labelling and updating online models in the presence of concept drift in cybersecurity	—	talvez	conformal em cibersegurança (detecção), não mapeamento
+105056914389	2026	Fuzzy-conformal graph neural networks with distribution-free coverage guarantees for cybersecurity anomaly detection	—	talvez	idem
+105044960444	2026	ConformIDS: Adaptive Conformal Prediction for Uncertainty-aware Intrusion Detection in IoMT	—	excluir	conformal em IDS — citar em bloco só como exemplo de uso em segurança
+85204955531	2024	Toward a Reliable Network-Based IDS for SCADA: A Classification with Reject Option Approach	—	excluir	idem (reject option em IDS)
+OUTROS	—	27 registros restantes (S3 v2)	—	excluir	IDS/malware/IoT/medição — conformal fora de normas
+NOTA	—	S3 v1 (com "standard*"/regulat*/audit*) = 1.185 registros, ruído de "standard deviation"; triados os 200 primeiros por data, os relevantes foram copiados acima	—	—	refinamento registrado em log_buscas.csv

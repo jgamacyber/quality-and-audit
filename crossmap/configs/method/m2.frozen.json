@@ -1,0 +1,40 @@
+{
+  "config_sha256": "6fd0585a7ea10a4fbad8c153cfc59eba75b5bd40a9192329d243348d13ecdb35",
+  "chosen": {
+    "softr": "softr_lam0.1_iters1",
+    "ilp": "ilp_t0.3_mu0.5_topk5"
+  },
+  "validation_mean": {
+    "none": 0.6247065143106452,
+    "soft_lam0.25_iters1": 0.25838977320660755,
+    "soft_lam0.25_iters2": 0.2677550233766757,
+    "soft_lam0.25_iters3": 0.2676888653563344,
+    "soft_lam0.5_iters1": 0.16298486205522625,
+    "soft_lam0.5_iters2": 0.18363897479238206,
+    "soft_lam0.5_iters3": 0.17268037705455017,
+    "soft_lam1.0_iters1": 0.1387492951940039,
+    "soft_lam1.0_iters2": 0.13433694025356868,
+    "soft_lam1.0_iters3": 0.11889265112275407,
+    "soft_lam2.0_iters1": 0.13731952985699283,
+    "soft_lam2.0_iters2": 0.12461322732947126,
+    "soft_lam2.0_iters3": 0.09555417416525509,
+    "softr_lam0.1_iters1": 0.6250496515655473,
+    "softr_lam0.1_iters2": 0.6229962208388429,
+    "softr_lam0.25_iters1": 0.5904210792839428,
+    "softr_lam0.25_iters2": 0.5937825964315702,
+    "softr_lam0.5_iters1": 0.5466323538475673,
+    "softr_lam0.5_iters2": 0.5540394634927239,
+    "softr_lam1.0_iters1": 0.49117983655594044,
+    "softr_lam1.0_iters2": 0.5063020200892729,
+    "ilp_t0.2_mu0.5_topk5": 0.6213350806760537,
+    "ilp_t0.2_mu1.0_topk5": 0.6229629150842085,
+    "ilp_t0.2_mu2.0_topk5": 0.6239226338392648,
+    "ilp_t0.3_mu0.5_topk5": 0.6270750461199666,
+    "ilp_t0.3_mu1.0_topk5": 0.6197102800380951,
+    "ilp_t0.3_mu2.0_topk5": 0.6248485597651907,
+    "ilp_t0.5_mu0.5_topk5": 0.6244872160650312,
+    "ilp_t0.5_mu1.0_topk5": 0.6241084281862432,
+    "ilp_t0.5_mu2.0_topk5": 0.6247065143106452
+  },
+  "rule": "maior MAP@10 médio na validação interna, por versão"
+}

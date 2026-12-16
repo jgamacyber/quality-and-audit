@@ -1,0 +1,18 @@
+# Fase 4b — escores no grafo de normas para o M2 (consistência de ciclo).
+# Arestas = 5 pares com gabarito (incl. P1b, desvio D2) + 4 sem gabarito que fecham ciclos de 3 normas.
+# Cada aresta é pontuada nos dois sentidos para TODOS os requisitos da norma de origem (não só os com gabarito).
+edges:
+  - [CIS81, CSF2]
+  - [CSF2, ISO27001]
+  - [CSF2, SP80053]
+  - [PF, SP80053]
+  - [ISO27001, SP80053]     # P1b (D2)
+  - [CIS81, ISO27001]       # sem gabarito
+  - [CIS81, SP80053]        # sem gabarito
+  - [PF, CSF2]              # sem gabarito
+  - [PF, ISO27001]          # sem gabarito
+# Escore do LLM no grafo: Granite zero-shot (B4). Few-shot (B5) sortearia exemplos do gabarito de pares que serão
+# teste em algum fold do M2; o zero-shot não usa gabarito nenhum. A comparação com/sem M2 usa os mesmos escores.
+llm: granite8b
+mode: zeroshot
+out_dir: results/graph

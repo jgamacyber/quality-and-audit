@@ -1,0 +1,67 @@
+{
+  "source_commit": "0180e11a44993645947c8760a53aa777db066ea7",
+  "n_requirements": 533,
+  "expected_requirements": 533,
+  "n_norms": 14,
+  "duplicate_uids": [],
+  "n_edges": 777,
+  "edges_by_resolution": {
+    "exact": 573,
+    "absent": 189,
+    "parent": 14,
+    "norm_level": 1
+  },
+  "unparsed_segments": [],
+  "guides": {
+    "ia-segura": {
+      "file": "01_IA_Segura_ISO27090_ISO42001_AIRMF.html",
+      "title": "IA Segura — ISO 27090, ISO 42001 e NIST AI RMF",
+      "norms": {
+        "ISO27090": 35,
+        "ISO42001": 51,
+        "AIRMF": 40
+      }
+    },
+    "sgsi-csf": {
+      "file": "02_SGSI_ISO27001_NIST_CSF2.html",
+      "title": "SGSI — ISO 27001 e NIST CSF 2.0",
+      "norms": {
+        "ISO27001": 57,
+        "CSF2": 49
+      }
+    },
+    "privacidade": {
+      "file": "03_Privacidade_ISO27701_NIST_PF.html",
+      "title": "Privacidade — ISO 27701:2025 e NIST Privacy Framework",
+      "norms": {
+        "ISO27701": 51,
+        "PF": 34
+      }
+    },
+    "controles-tecnicos": {
+      "file": "04_Controles_Tecnicos_NIST80053_CIS81.html",
+      "title": "Controles Técnicos — NIST SP 800-53 e CIS Controls v8.1",
+      "norms": {
+        "SP80053": 44,
+        "CIS81": 38
+      }
+    },
+    "risco": {
+      "file": "05_Riscos_ISO27005_ISO31000_COSO_ERM.html",
+      "title": "Gestão de Riscos — ISO 27005, ISO 31000 e COSO ERM",
+      "norms": {
+        "ISO27005": 25,
+        "ISO31000": 27,
+        "COSO": 20
+      }
+    },
+    "hpc": {
+      "file": "06_HPC_NIST_SP800-223_SP800-234.html",
+      "title": "HPC Security — NIST SP 800-223 e SP 800-234",
+      "norms": {
+        "SP800223": 19,
+        "SP800234": 43
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "queries_with_gold": 303,
+  "norm_pairs_with_gold": [
+    "AIRMF–ISO42001",
+    "CIS81–CSF2",
+    "CSF2–ISO27001",
+    "CSF2–SP80053",
+    "PF–SP80053"
+  ],
+  "positives_per_query_mean": 2.31,
+  "lopo_folds": {
+    "AIRMF–ISO42001": 81,
+    "CIS81–CSF2": 32,
+    "CSF2–ISO27001": 80,
+    "CSF2–SP80053": 72,
+    "PF–SP80053": 38
+  },
+  "temporal_pairs": 154,
+  "zeroshot_queries": 345,
+  "annotation_candidates": 1478,
+  "annotation_by_reason": {
+    "b0_indicative": 71,
+    "lexical_top": 1035,
+    "open_transitive_path": 27,
+    "random_negative_candidate": 345
+  }
+}

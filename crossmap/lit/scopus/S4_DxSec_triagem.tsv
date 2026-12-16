@@ -1,0 +1,20 @@
+scopus_id	ano	titulo	fonte	decisao_titulo	motivo
+105022408121	2025	TransClean: Finding False Positives in Multi-Source Entity Matching Under Real-World Conditions via Transitive Consistency	—	incluir	consistência transitiva para limpar FP em casamento multi-fonte — precedente direto de M2
+85115830861	2021	Exploiting Transitivity for Entity Matching	—	incluir	transitividade em entity matching (M2)
+105007877598	2024	GraLMatch: Matching Groups of Entities with Graphs and Language Models	EDBT	incluir	grafo + LM para casamento multi-fonte (M2)
+105046007400	2026	Unlocking the Power of Large Language Models for Multi-table Entity Matching	—	incluir	LLM multi-tabela (M2)
+105033904137	2026	Learning from unknown-unknowns: inconsistency-driven sampling for improving LLM entity matching	—	incluir	inconsistência como sinal para LLM (M2/M3)
+105000694839	2025	Inconsistency-driven approach for human-in-the-loop entity matching	—	incluir	inconsistência -> revisão humana (M2+M3)
+85117278521	2022	The role of transitive closure in evaluating blocking methods for dirty entity resolution	—	talvez	fecho transitivo em ER
+105009648270	2025	Graph Metrics-driven Record Cluster Repair meets LLM-based active learning	—	talvez	reparo de clusters (M2)
+85192704202	2023	Aligning Network of Ontologies using Graph AI	—	incluir	redes de ontologias (composição de alinhamentos)
+85127519703	2022	Matching Network of Ontologies: A Random Walk and Frequent Itemsets Approach	—	incluir	idem
+85214578437	2024	Bridge-Concepts: Establishing Harmonized Networks of Ontologies	—	talvez	idem
+85075744746	2019	Decentralized Reasoning on a Network of Aligned Ontologies with Link Keys	—	talvez	idem
+105049160296	2026	Detecting False Assurance in Cloud Control Inheritance Using a Federated Compliance Integrity Graph	—	incluir	composição/herança de controles e falsa garantia — relação com M2 (veio da S4 v1)
+105055616897	2027	Improving Interoperability Among Defence and National Security Ontologies: Analysis and Evaluation Tasks	—	talvez	interoperabilidade de ontologias de defesa (veio da S4 v1)
+85189549918	2024	Discrete Cycle-Consistency Based Unsupervised Deep Graph Matching	—	incluir	ciclo-consistência em casamento de grafos (método; veio da S4 v1)
+105023829344	2025	Investigating Non-Transitivity in LLM-as-a-Judge	—	incluir	não-transitividade de LLMs como juízes (M2/B5; veio da S4 v1)
+85180752538	2023	OM 2023 Proceedings	—	excluir	anais completos (buscar OAEI separadamente)
+OUTROS	—	restantes S4 v2 (83) e S4 v1 (309)	—	excluir	CycleGAN/imagem médica, linguística ("transitive"), meta-análise em rede, materiais
+NOTA	—	S4 v1 = 309 (dominado por CycleGAN); S4 v2 restringe o segundo termo a matching/ER/crosswalk/controle/conformidade = 83	—	—	refinamento registrado em log_buscas.csv

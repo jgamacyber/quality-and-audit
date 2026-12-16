@@ -1,0 +1,2 @@
+primary,cells,cells_won,share_won,share_ok,central_r_fn,central_r_fp,central_cost_primary,central_best_comparator,central_cost_comparator,diff_mean,diff_ci_lo,diff_ci_hi,central_significant,aurc_m3p,aurc_maxconf_p,n_test
+m3pk,20,9,0.45,False,5,2,9.71947,l2d_p,9.41254,0.30693,-0.06939,0.67987,False,10.04739,10.35502,303

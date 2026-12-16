@@ -1,0 +1,56 @@
+id	doi	primeiro_autor	ano	venue	frente	nota_do_resumo (paráfrase)	decisao_final
+105055618743	10.1007/s44443-026-01427-6	Alaidaros	2026	J. King Saud Univ. CIS	mapeamento	ranqueamento bidirecional híbrido (denso+esparso+ontologia+léxico+agregação por LLM) para ECC saudita↔ISO 27001; P@1 98% por validação de especialistas; sem garantia estatística, sem transitividade, um par de normas	incluir
+105034771964	10.1109/ACCESS.2026.3680302	Song	2026	IEEE Access	mapeamento	crosswalk SP 800-53 → funções do AI RMF com TF-IDF + Sentence-BERT em processo de dois estágios	incluir
+105014516369	10.1007/978-3-031-94956-2_12	Hirschmeier	2025	CCIS	mapeamento	avalia LLMs para casar requisitos de segurança de nuvem (CCM) e analisa qualitativamente as dificuldades	incluir
+85119366968	10.1109/CLOUD53861.2021.00027	Agarwal	2021	IEEE CLOUD	mapeamento	mapeia controles do cliente para checagens do provedor de nuvem regulada com assistência de IA; motivação: meses de trabalho manual	incluir
+105058292167	10.1109/VTC2026-Spring68026.2026.11756705	Djebbar	2026	IEEE VTC	mapeamento	harmoniza ISO 27001/CSF 2.0/IEC 62443-3-3 com dual-encoder; F1 médio 0,73; liga a CVEs	incluir
+105047772667	10.1109/EuroSPW72509.2026.00057	Mironov	2026	EuroS&PW	mapeamento manual	mapeia cenários OWASP LLM Top 10 para categorias do CSF 2.0 manualmente para estimar risco residual	incluir (contexto)
+85197935196	10.1016/j.cose.2024.103964	McIntosh	2024	Computers & Security	análise de normas	análise qualitativa de CSF 2.0, COBIT, ISO 27001, ISO 42001 para riscos de LLM, com LLMs e especialistas	incluir (já citado)
+105055181154	10.1007/978-3-032-41327-7_17	Herrera Lara	2027	CCIS	auditoria/evidência	auditoria em instituições financeiras: detecção de achados determinística + RAG para evidência + LLM local só para relatório	incluir
+105055683880	10.1109/IS71416.2026.11727175	Shaikh	2026	IEEE IS	auditoria/evidência	RAG multi-modelo mapeia vulnerabilidades de relatório de auditoria a diretrizes ISO/NIST e gera escores de risco	incluir
+105046110774	10.1109/3SCEA68071.2026.11602932	Alkhateri	2026	IEEE 3SCEA	documentação	LLM ajustado gera documentação de segurança; cita que trabalhos anteriores focam mapeamento de controles	talvez→excluir (geração de documentos)
+105037445927	10.1109/ICISCoIS62701.2026.11447857	Narendharakumar	2026	ICISCoIS	evidência técnica	orquestra LLMs comerciais para ler configurações de dispositivos e comparar com ISO 27001/NIST/GDPR	incluir
+85214085112	10.1109/ACCESS.2024.3524496	Ali	2025	IEEE Access	recomendação de normas	ML recomenda normas/auditorias para infraestrutura crítica	excluir (não mapeia requisitos)
+105051156811	10.1007/s10207-026-01336-9	Ogayemi	2026	Int. J. Inf. Secur.	mapeamento manual	análise doutrinária: obrigações do AI Act/CRA em "átomos" mapeados a controles de catálogos existentes	incluir
+105038318917	10.1109/ISDFS69419.2026.11459054	Berry	2026	ISDFS	mapeamento/evidência	RAG para CMMC 2.0 / SP 800-171: mapeamento de IDs de controle, rationales rastreáveis e análise de lacunas preliminar	incluir
+105047327258	10.1109/BigDataSecurity69476.2026.00012	Palanisamy	2026	IEEE BigDataSecurity	mapeamento	SBERT casa políticas de fabricantes IoT com NIST/leis; anota em OWL	incluir
+105021647823	10.1016/j.cose.2025.104711	Oranekwu	2026	Computers & Security	conformidade simbólica	ontologia+SWRL+LLM/RAG para NISTIR 8259 em IoT, avaliação em tempo real	incluir
+85218064800	10.1109/BigData62323.2024.10825755	Oranekwu	2024	IEEE BigData	conformidade simbólica	versão anterior (KG de NIST IR 8259)	incluir (agrupar com anterior)
+105046234528	10.1109/AICCONF69182.2026.11600673	Xiong	2026	AICCONF	evidência técnica	verificação automática de configuração de IEDs contra baselines (NERC CIP, IEC 62351) com NLP+KG	incluir
+105057990554	10.3390/buildings16224502	Wu	2026	Buildings	conformal/regulação	RCASR: seleciona provisões regulatórias aplicáveis com controle de risco sob orçamento de revisão; recall 0,515→0,709 em fotos de obras	incluir (precedente mais próximo de M1)
+105050461065	10.1016/j.ins.2026.124128	Jalalvand	2027	Information Sciences	deferência	L2D com feedback humano para priorização de alertas em SOC	incluir
+105056303593	10.3390/app162110682	Kweon	2026	Applied Sciences	deferência/auditável	encaminhamento para revisão sob limites de FPR, capacidade e recall mínimo; limiares congelados antes do teste	incluir
+105055329138	10.1007/978-981-92-6510-7_11	Pham	2027	LNCS	deferência por custo	agir vs. deferir como decisão de custo esperado com limite superior conservador do risco; separa custos de erro humano e de máquina	incluir
+105022408121	10.1109/ACCESS.2025.3632400	De Meer Pardo	2025	IEEE Access	consistência/M2	TransClean: "consistência transitiva" no grafo de pares previstos para detectar falsos positivos em casamento multi-fonte com pouca rotulação	incluir
+85115830861	10.1007/978-3-030-80418-3_20	Baas	2021	LNCS	consistência/M2	impor transitividade ad hoc reduz precisão; propõem cluster editing a partir da similaridade	incluir (achado alinhado ao nosso ILP −0,008)
+105007877598	10.48786/edbt.2025.01	De Meer Pardo	2024	EDBT	consistência/M2	casamento de grupos multi-fonte; efeito de registros casados por transitividade (caminhos no grafo)	incluir
+105046007400	10.1007/978-981-95-3352-7_17	Tang	2026	LNCS	LLM/ER multi-tabela	LLM4MEM: casamento multi-tabela com LLM	incluir (contexto)
+105033904137	10.47989/ir31iConf64127	Okayama	2026	Information Research	inconsistência→anotação	triângulos que violam transitividade pontuados e priorizados para anotação humana em ER com LLM	incluir (próximo de M2+M3)
+105000694839	10.47989/ir30iConf47140	Ito	2025	Information Research	inconsistência→humano	ER com humano no laço guiado por inconsistência, contra o problema "unknown-unknown" (erro confiante)	incluir
+85192704202	—	Teymurova	2023	CEUR (doutorado)	redes de ontologias	alinhamento de múltiplas ontologias com Graph AI (proposta de doutorado)	excluir (proposta, sem resultados)
+85127519703	10.1109/ACCESS.2022.3164067	Santos	2022	IEEE Access	redes de ontologias	alinhamento de rede de ontologias por random walk + itemsets frequentes	incluir
+105049160296	10.1109/CLOUD72782.2026.00062	Sanna	2026	IEEE CLOUD	evidência/herança de controles	grafo de integridade de conformidade com métricas de frescor de evidência e taxa de falsa garantia	incluir
+85189549918	10.1609/aaai.v38i6.28332	Tourani	2024	AAAI	ciclo-consistência	casamento de grafos não supervisionado com consistência de ciclo discreta (visão)	incluir (método)
+105023829344	—	Xu	2025	PMLR	não-transitividade LLM	juízes LLM têm preferências não transitivas no AlpacaEval; rankings sensíveis ao baseline	incluir
+105048316861	10.1109/CITS70307.2026.11637188	Rajput	2026	IEEE CITS	evidência técnica	remediação com LLM dos 92 controles do CIS Benchmark Oracle 19c, verificada	incluir
+85197911193	10.1109/ICNC59896.2024.10555963	Bandara	2024	ICNC	evidência técnica	RMF automatizado com GPT-3.5 + blockchain + OpenSCAP	incluir
+105035554064	10.1109/ICECMSN68058.2025.11383204	Depuru	2025	ICECMSN	evidência técnica	assistente de auditoria híbrido regra + LLM; 4.200 arquivos de configuração	incluir
+105010316305	10.1109/ICSE55347.2025.00017	Lian	2025	ICSE	evidência técnica	primeira análise empírica de LLMs como validadores de configuração (Ciri)	incluir
+105016996811	10.1109/IWQoS65803.2025.11143399	Li	2025	IWQoS	evidência técnica	LLM extrai conhecimento estruturado + raciocínio em KG para validar configuração de rede	incluir
+105045953068	10.1145/3820171.3806917	Jiang	2026	Perf. Eval. Review	evidência técnica	CAP: prompting ciente de contexto para detectar má configuração de rede	incluir
+105037863588	10.1109/TCE.2026.3689049	Zhai	2026	IEEE TCE	evidência técnica	LLM sintetiza código de validação para detecção determinística de má configuração	incluir (análogo ao híbrido)
+105035783542	10.1145/3745766	Wen	2026	ACM TOSEM	evidência técnica	SlsDetector: LLM para má configuração em AWS SAM	incluir
+105048840354	10.1109/ICETICS69505.2026.11651216	Yarrapothu	2026	ICETICS	evidência técnica	LLMs ajustados para má configuração multi-nuvem	talvez (resumo genérico)
+105017377592	10.1007/978-3-032-05727-3_39	Romeo	2026	CCIS	evidência técnica	ARPaCCino: agente RAG gera regras Rego e verifica IaC	incluir
+105055167360	10.1145/3838938.3838949	Lin	2026	SDDT	juiz LLM	revisão: vieses, dependência de artefatos e inconsistência de LLM-as-a-judge em segurança	incluir
+arXiv:2608.07515	—	Dhiman	2026	arXiv	normas de IA	reconcilia ISO 42001, AI RMF e AI Act numa taxonomia unificada por análise documental; afirma que crosswalks no nível de controle são incompletos e por vezes enganosos	incluir (apoia a motivação de M1: incerteza do mapeamento)
+arXiv:2604.22789	—	Butt	2026	arXiv	harmonização manual	consolida 154 obrigações (ISO 42001, AI Act, AI RMF) em 12 controles por metodologia de crosswalk em 5 fases	incluir
+arXiv:2610.22702	—	Ceesay	2026	arXiv	mapeamento operacional	liga alertas Suricata a controles SP 800-53 por RAG + ranqueamento por LLM; "confiança" média 0,87 sem calibração	incluir
+arXiv:2610.07866	—	Kekatos	2026	arXiv	risco da propagação	"efeito amplificador": correlação sugerida por IA e propagação automática de respostas/evidências entre frameworks replicam um erro em muitas obrigações	incluir (motiva M2+M3)
+arXiv:2607.24343	—	Rahman	2026	arXiv	conformal	CRC estratificado por papel de argumento em chamadas de ferramenta de LLM; CRC agregado sub-cobre papéis raros	incluir (paralelo à cobertura por norma do M1)
+arXiv:2611.25342	—	Yildirim	2026	arXiv	conformal/conformidade	conformal Mondrian como triagem em conformidade de fotos ICAO; marginal sub-cobre violações	incluir (paralelo ao H1 α=0,20)
+arXiv:2607.14157	—	Manoharan	2026	arXiv	conformal/recuperação	controle de risco por domínio em recuperação multi-domínio; abstém quando o orçamento é inviável	talvez
+IEEE-1	10.1109/ICIMIA69818.2026.11744947	Kailash Chandra	2026	ICIMIA	mapeamento+confiança	políticas↔93 controles ISO 27001:2022 (206 políticas, κ=0,58); SBERT 28,6% exato / 51,0% top-3; faixas de confiança por limiar de F1 (heurísticas, sem garantia)	incluir (concorrente mais próximo de M1/M3)
+IEEE-2	10.1109/ICAIRA72375.2026.11768824	Badlani	2026	ICAIRA	mapeamento	biblioteca única de 43 controles (AI Act + AI RMF); mapeia características de sistema → controles; F1 0,923 em corpus sintético de 300 sistemas	incluir
+IEEE-3	10.1109/SmartComp-Companion70724.2026.00029	Bianchi	2026	SmartComp Companion	mapeamento controle–métrica	Sentence Transformers associam 70 controles EUCS a métricas; nDCG@10 0,275→0,504	incluir
+WOS-1	10.1016/j.comnet.2026.112922	Amjad	2027	Computer Networks 292:112922	evidência+mapeamento	NSCAT: auditoria de firewall multi-fabricante com LLM e mapeamento de achados ao SP 800-53 por recuperação híbrida (semântica+palavra-chave), ancorada no texto do controle	incluir (mais próximo de H4)

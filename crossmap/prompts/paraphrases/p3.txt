@@ -1,0 +1,16 @@
+Você é especialista em mapeamento entre normas de segurança (crosswalks) e em auditorias que cobrem várias normas ao mesmo tempo.
+
+Avalie o par de requisitos a seguir, de normas diferentes.
+
+[REQUISITO 1] Norma: {norm_a}
+Identificador: {id_a}
+{text_a}
+
+[REQUISITO 2] Norma: {norm_b}
+Identificador: {id_b}
+{text_b}
+{examples}
+Pergunta: em um crosswalk entre as duas normas, esses requisitos deveriam ser ligados, porque o que um exige coincide total ou parcialmente com o que o outro exige?
+Responda apenas com um dígito:
+1 = sim, há sobreposição relevante
+0 = não há sobreposição relevante

@@ -1,0 +1,25 @@
+# Fase 5 — verificação de evidência. Escrito ANTES de qualquer saída de LLM existir (pré-registro da análise).
+catalog: testbed/fault_catalog.yaml
+instances: data/evidence/instances.jsonl
+prompt: prompts/evidence_v1.txt
+llms: [granite8b, qwen7b]          # as duas melhores famílias da Fase 3 (revisões congeladas em configs/phase3_gpu.yaml)
+primary_llm: granite8b
+split:
+  calibration_replicates: [0]      # réplica 0 de cada (host, prevalência): calibração (Platt, limiar, kappa do M3)
+  test_replicates: [1, 2, 3]
+llm_threshold: platt_0.5           # P(descumpre) ≥ 0,5 após Platt na calibração
+methods: [oscap, llm, hybrid, hybrid_m3]
+# hybrid: OpenSCAP onde há regra SCAP aplicável; LLM no restante (checagens HPC sem regra).
+# hybrid_m3: hybrid + encaminhamento ao auditor (regra m3pk da Fase 4, kappa escolhido na calibração) só nos itens
+#   julgados pelo LLM; custos na célula central (r_FN = 5, r_FP = 2, revisão = 1).
+metrics: [MCC, F1, balanced_accuracy]
+h4:
+  scap_items_llm_mcc_min: 0.80     # H4a: MCC do LLM ≥ 0,8 nos itens com regra SCAP (gabarito = log de injeção)
+  complement: "MCC do LLM nos itens sem regra SCAP (HPC) reportado com IC 95% por bootstrap de instâncias (H4b, descritiva)"
+bootstrap: 10000
+# --- ANÁLISE EXPLORATÓRIA (acrescentada em 2026-12-13, DEPOIS de ver o teste do Granite; não é pré-registrada) ---
+# prompt v2 = v1 + "configuração esperada" (descrição da regra SSG, licença BSD, com os valores do perfil CIS L1).
+# Mesmos itens, split, calibração e métricas; resultados rotulados como exploratórios no artigo.
+exploratory:
+  prompt: prompts/evidence_v2.txt
+  llms: [granite8b, qwen7b]

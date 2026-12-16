@@ -1,0 +1,11 @@
+mode,norm_a,norm_b,gold_pairs,b0_pairs,tp,precision,recall
+strict,AIRMF,ISO42001,103,45,24,0.533,0.233
+strict,CIS81,CSF2,19,2,2,1.0,0.105
+strict,CSF2,ISO27001,101,42,33,0.786,0.327
+strict,CSF2,SP80053,94,1,0,0.0,0.0
+strict,PF,SP80053,33,0,0,,0.0
+expanded,AIRMF,ISO42001,103,45,24,0.533,0.233
+expanded,CIS81,CSF2,19,2,2,1.0,0.105
+expanded,CSF2,ISO27001,230,43,35,0.814,0.152
+expanded,CSF2,SP80053,104,1,0,0.0,0.0
+expanded,PF,SP80053,38,0,0,,0.0

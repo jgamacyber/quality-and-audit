@@ -1,0 +1,14 @@
+{
+  "config_sha256": "c51b2043cf4403cd537e9af1f4c49bbcac4e2d1c584ff649498d2591aab7e5a1",
+  "primary_policy": "m3pk",
+  "validation_central_cost": {
+    "m3p": 10.603333333333333,
+    "m3pk": 9.983333333333333,
+    "m3pc": 10.603333333333333,
+    "human_p": 46.91,
+    "threshold_p": 11.6,
+    "maxconf_p": 10.163333333333334,
+    "l2d_p": 10.436666666666667
+  },
+  "rule": "menor custo de validação na célula central; empate relativo < 0,5% -> primeira candidata"
+}

@@ -1,0 +1,30 @@
+# M1 — predição conforme (Fase 4a). Escrito ANTES de qualquer execução no teste.
+# v2 (antes do teste): v1 deixava crc (FNR) concorrer com variantes de cobertura da consulta inteira, o que
+# misturava garantias diferentes; corrigido antes de qualquer contato com o teste (ver STATE.md).
+# Fonte primária escolhida só na validação: maior MAP@10 médio de train_val entre todos os baselines
+# (B5 Granite 0,549 > B4 Granite 0,541 > B5 Qwen 0,540 > ... > bge-m3 0,498); vence em 4 de 5 folds.
+primary_source: B5_llm-granite8b__default
+secondary_sources:              # "trocando o LLM de base" (ablação) + melhor denso
+  - B4_llm-granite8b__default
+  - B5_llm-qwen7b__default
+  - B5_llm-phi35mini__default
+  - B2_dense-bgem3__default
+alphas: [0.05, 0.10, 0.20]
+variants: [scp, crc, mondrian, weighted, topk, topk_fnr]
+# Concorrem a primária só as variantes com a garantia de H1 (todos os positivos da consulta no conjunto).
+# crc controla outra quantidade (FNR esperado) e é reportada como secundária, contra o seu próprio top-k (topk_fnr).
+primary_candidates: [scp, mondrian, weighted]
+calibration_split: calibration  # partição de calibração do fold (55–67 consultas), separada do teste
+seeds: [0, 1, 2, 3, 4]          # cada seed = subamostra de 90% da calibração (variabilidade); veredito com 100%
+subsample: 0.9
+# Regra de escolha da variante primária (decidida aqui, aplicada na validação interna):
+# validação = leave-one-pair-out dentro da calibração de cada fold (calibra em 3 pares, avalia no 4º);
+# entre as primary_candidates, ficam as que têm cobertura média de validação >= 1 - alpha - 0,02
+# nos 3 alphas; escolhe-se a de menor tamanho médio de conjunto;
+# se nenhuma passar, a de maior cobertura mínima entre os alphas.
+primary_variant_rule: valid_coverage_then_size
+# H1 (pré-registro): unidade = norma-alvo da consulta de teste, agregando os folds em que ela é testada (7 normas);
+# sucesso se cobertura agregada >= 1 - alpha - 0,02 e >= 1 - alpha - 0,02 em >= 80% das normas;
+# IC 95% de Clopper–Pearson por norma; eficiência: Wilcoxon pareado por consulta do tamanho vs top-k (mesmo alpha).
+h1_tolerance: 0.02
+h1_norm_share: 0.80

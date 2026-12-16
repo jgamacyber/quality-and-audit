@@ -1,0 +1,89 @@
+decisao	origem	id	ano	titulo	motivo
+incluir	IEEE_novos	IEEE-1		NLP-based Decision-Support Framework for GRC: Policy–Control Mapping, Confidence Flagging and Explainability	mapeamento política–controle com sinalização por confiança — concorrente direto de M1/M3
+incluir	IEEE_novos	IEEE-2		Automated AI Compliance Assessment Using a Compliance-as-Code Control-Mapping Framework	mapeamento de controles como código
+incluir	IEEE_novos	IEEE-3		Automatic Association of Cloud Security Controls and Quantifiable Metrics for Certification	associação automática controle–métrica (certificação de nuvem)
+incluir	S1_A	105055618743	2026	Leveraging artificial intelligence for cross-framework cybersecurity control mapping: a hybrid natural language processing approach	mapeamento entre frameworks com NLP — concorrente direto
+incluir	S1_A	105034771964	2026	Semantic Similarity-Based AI RMF and NIST SP 800-53 Integrated Crosswalk Structured Process	crosswalk AI RMF x 800-53 por similaridade semântica — concorrente direto
+incluir	S1_A	105014516369	2025	Efficacy of Large Language Models in Mapping Cloud Security Requirements: A Data-Centric View	LLM para mapeamento de requisitos de segurança
+incluir	S1_A	85119366968	2021	AI-Assisted Security Controls Mapping for Clouds Built for Regulated Workloads	mapeamento de controles assistido por IA
+incluir	S1_A	105058292167	2026	Unified Threat to Control Framework with NLP-Assisted Harmonization In IT, OT, and IoT Sectors	harmonização de controles com NLP
+incluir	S1_A	105047772667	2026	Risk Management Framework for LLM-Enabled Identity Tools: Mapping OWASP LLM Top 10 to NIST CSF 2.0	mapeamento OWASP LLM x CSF 2.0 (manual?) — verificar
+incluir	S1_A	85197935196	2024	From COBIT to ISO 42001: Evaluating cybersecurity frameworks ... commercializing large language models	já em extracao.csv
+incluir	S1_A	105055181154	2027	AI-Assisted Cybersecurity Compliance Auditing: A RAG-Based Approach	auditoria de conformidade com RAG (evidência)
+incluir	S1_A	105055683880	2026	Automating Security Risk Assessment: A RAG-Based Approach for Compliance Auditing	auditoria de conformidade com RAG (evidência) — possível versão do anterior
+incluir	S1_A	105046110774	2026	Fine-Tuned Organization-Specific LLMs for Security Compliance: Improving Accuracy and Style Consistency	LLM para conformidade
+incluir	S1_A	105037445927	2026	Intelligent Security Posture Orchestration: Framework for Automated Network Device Security Assessment and Regulatory Mapping	avaliação técnica de configuração + mapeamento regulatório (H4)
+incluir	S1_A	85214085112	2025	An Automated Compliance Framework for Critical Infrastructure Security Through Artificial Intelligence	conformidade automatizada com IA
+incluir	S2_BxMap	105051156811	2026	From obligation to enforcement: mapping EU AI act and CRA cybersecurity requirements to technical controls for LLM-based autonomous agents	mapeamento requisito regulatório -> controle técnico
+incluir	S2_BxMap	105038318917	2026	AskCMMC.ai for AI-Driven CMMC 2.0 Compliance Automation	automação de conformidade com LLM (CMMC/800-171)
+incluir	S2_BxMap	105047327258	2026	Semantic Policy Regulation Mapping for IoT Cybersecurity Compliance	mapeamento semântico política–regulação
+incluir	S2_BxMap	105021647823	2026	Scalable automation for IoT cybersecurity compliance: Ontology-driven reasoning for real-time assessment	conformidade por ontologia + avaliação técnica (alternativa simbólica)
+incluir	S2_BxMap	85218064800	2024	Automated Knowledge Framework for IoT Cybersecurity Compliance	mesmo grupo do anterior — mapeamento IoT
+incluir	S2_BxMap	105046234528	2026	An Automated Configuration Verification Framework for Substation Equipment Based on Security Baseline Compliance	verificação de configuração por baseline (H4)
+incluir	S3_CxSec	105057990554	2026	Risk-Controlled Applicability Set Retrieval for Regulation-Grounded Construction-Site Visual Screening	controle de risco conformal sobre conjuntos de normas recuperadas — precedente mais próximo de M1
+incluir	S3_CxSec	105050461065	2027	Adaptive alert prioritisation in security operations centres via learning to defer with human feedback	learning-to-defer em segurança (M3); veio da S3 v1
+incluir	S3_CxSec	105056303593	2026	An Auditable Review-Referral Framework for Public PE Malware Scores at Software Supply-Chain Gates	encaminhamento para revisão humana auditável (M3)
+incluir	S3_CxSec	105055329138	2027	Knowing when to Defer: A Risk-Calibrated Deferral Policy for Agentic AI in Financial Decision-Making	deferência calibrada por risco (M3); veio da S3 v1
+incluir	S4_DxSec	105022408121	2025	TransClean: Finding False Positives in Multi-Source Entity Matching Under Real-World Conditions via Transitive Consistency	consistência transitiva para limpar FP em casamento multi-fonte — precedente direto de M2
+incluir	S4_DxSec	85115830861	2021	Exploiting Transitivity for Entity Matching	transitividade em entity matching (M2)
+incluir	S4_DxSec	105007877598	2024	GraLMatch: Matching Groups of Entities with Graphs and Language Models	grafo + LM para casamento multi-fonte (M2)
+incluir	S4_DxSec	105046007400	2026	Unlocking the Power of Large Language Models for Multi-table Entity Matching	LLM multi-tabela (M2)
+incluir	S4_DxSec	105033904137	2026	Learning from unknown-unknowns: inconsistency-driven sampling for improving LLM entity matching	inconsistência como sinal para LLM (M2/M3)
+incluir	S4_DxSec	105000694839	2025	Inconsistency-driven approach for human-in-the-loop entity matching	inconsistência -> revisão humana (M2+M3)
+incluir	S4_DxSec	85192704202	2023	Aligning Network of Ontologies using Graph AI	redes de ontologias (composição de alinhamentos)
+incluir	S4_DxSec	85127519703	2022	Matching Network of Ontologies: A Random Walk and Frequent Itemsets Approach	idem
+incluir	S4_DxSec	105049160296	2026	Detecting False Assurance in Cloud Control Inheritance Using a Federated Compliance Integrity Graph	composição/herança de controles e falsa garantia — relação com M2 (veio da S4 v1)
+incluir	S4_DxSec	85189549918	2024	Discrete Cycle-Consistency Based Unsupervised Deep Graph Matching	ciclo-consistência em casamento de grafos (método; veio da S4 v1)
+incluir	S4_DxSec	105023829344	2025	Investigating Non-Transitivity in LLM-as-a-Judge	não-transitividade de LLMs como juízes (M2/B5; veio da S4 v1)
+incluir	S5_ExSCAP	105048316861	2026	ORACLE-REMEDIATE: Context-Aware, Safety-Verified LLM Remediation for CIS Benchmark Compliance on Oracle Multitenant	LLM + CIS Benchmark (conformidade de configuração) — mais próximo de H4
+incluir	S5_ExSCAP	85197911193	2024	RMF-GPT: GPT-3.5, Blockchain, NFT, Model Cards and OpenSCAP Enabled Intelligent RMF Automation System	LLM + OpenSCAP + RMF
+incluir	S5_ExSCAP	105035554064	2025	LLM-based Security Audit Assistant for Configuration File Analysis	auditoria de configuração com LLM (H4)
+incluir	S5_ExSCAP	105010316305	2025	Large Language Models as Configuration Validators	LLM valida configuração (H4)
+incluir	S5_ExSCAP	105016996811	2025	Configchecker: Automated Network Configuration Validation with LLM and Knowledge Graph	validação de configuração híbrida LLM+KG (H4)
+incluir	S5_ExSCAP	105045953068	2026	CAP: Detecting Network Device Misconfigurations with Context-Aware Prompting of LLMs	LLM para má configuração (H4); duplicado 105040692490
+incluir	S5_ExSCAP	105037863588	2026	MisConfDetect: Deterministic Misconfiguration Detection via Automated Validation Code Synthesis	LLM gera código de checagem determinística — análogo ao híbrido (H4)
+incluir	S5_ExSCAP	105035783542	2026	LLM-Based Misconfiguration Detection for AWS Serverless Computing	idem
+incluir	S5_ExSCAP	105048840354	2026	Domain-Tuned LLMs for Detecting Misconfigurations in Multi-Cloud Architectures	idem
+incluir	S5_ExSCAP	105017377592	2026	ARPaCCino: An Agentic-RAG for Policy as Code Compliance	policy-as-code para conformidade
+incluir	S5_ExSCAP	105055167360	2026	LLM-as-a-Judge for Security Assessment: Limitations, Adversarial Vulnerabilities, and Mitigation Directions	limites de LLM como juiz em segurança (evidência/H4)
+incluir	WoS_novos	WOS-1	—	NSCAT: LLM-Driven firewall configuration auditing with Retrieval-Augmented Generation (RAG) based NIST SP 800-53 mapping	auditoria de configuração + mapeamento a 800-53 (H4 e mapeamento) — mais próximo do pipeline de evidência
+incluir	arXiv	arXiv:2608.07515		Bridging AI Risk Frameworks: Reconciling ISO/IEC 42001, the NIST AI Risk Management Framework, and ...	crosswalk entre normas que estão no nosso benchmark — concorrente/comparação direta
+incluir	arXiv	arXiv:2604.22789		UGAF-ITS: A Standards Harmonization Framework and Validation Tool for Multi-Framework AI Governance	harmonização multi-framework
+incluir	arXiv	arXiv:2610.22702		ACE: An AI-Orchestrated Intrusion Detection and Compliance Mapping Engine	mapeamento de conformidade automatizado
+incluir	arXiv	arXiv:2610.07866		The Amplifier Effect: Human-Factor Risks of AI-Suggested Correlation and Auto-Propagation in Multi-Framework ...	risco de propagação automática entre frameworks — motiva M2/M3
+talvez	IEEE_novos	IEEE-4		AI-Driven Zero Trust Gap Assessment and Remediation Advisor for Enterprise Cloud Environments	análise de lacunas
+talvez	IEEE_novos	IEEE-5		ChangeGuard-AI: Control-Aware Generative Review of Security Infrastructure Changes	revisão ciente de controles
+talvez	IEEE_novos	IEEE-6		QLoRA-Fusion-Based LLM Framework for Automated Vulnerability-Weakness Mapping in Industrial Control Systems	mapeamento CVE–CWE (taxonomias, não normas)
+talvez	S1_A	105052970117	2026	An Automated Risk-Based Critical Security Control Selection Approach for Research Infrastructures	seleção de controles CIS — adjacente
+talvez	S1_A	105050712491	2026	From Security Standards to Adversary Emulation: An AI-Assisted Framework for ICS Security Assessment	normas -> emulação; adjacente
+talvez	S1_A	105042734922	2026	Toward a Unified View of Cybersecurity Ontologies: A Systematic Review and Conceptual Consolidation	ontologias de segurança (alternativa ao mapeamento)
+talvez	S1_A	105014401366	2025	Enhancing Cybersecurity Curriculum Development Through European Cybersecurity Framework and Transformer Models	alinhamento texto–framework com transformers
+talvez	S1_A	105058101517	2026	Human-Supervised Agentic LLM Workflows for Industrial Cybersecurity: NIST-Aligned Task Mapping	mapeamento de tarefas a NIST
+talvez	S2_BxMap	105057938914	2026	Grounding ML and LLM-Based Risk Inference in a Shared SHACL Knowledge Layer: An NFCRM-1:2025 Case Study	grafo de conhecimento para risco/controles
+talvez	S2_BxMap	105037224712	2026	Hybrid ML-LLM Pipeline for Non-Governance IT Audits	auditoria de TI com LLM
+talvez	S2_BxMap	105012117001	2025	Feature Extraction and Compliance Classification of Text Files Using Large Language Models	classificação de conformidade de textos
+talvez	S3_CxSec	105055464063	2026	Closed-World Trustworthy Copilots for Legal and Regulatory Text	abstenção em texto regulatório; veio da S3 v1
+talvez	S3_CxSec	105007969602	2025	Conformal prediction for labelling and updating online models in the presence of concept drift in cybersecurity	conformal em cibersegurança (detecção), não mapeamento
+talvez	S3_CxSec	105056914389	2026	Fuzzy-conformal graph neural networks with distribution-free coverage guarantees for cybersecurity anomaly detection	idem
+talvez	S4_DxSec	85117278521	2022	The role of transitive closure in evaluating blocking methods for dirty entity resolution	fecho transitivo em ER
+talvez	S4_DxSec	105009648270	2025	Graph Metrics-driven Record Cluster Repair meets LLM-based active learning	reparo de clusters (M2)
+talvez	S4_DxSec	85214578437	2024	Bridge-Concepts: Establishing Harmonized Networks of Ontologies	idem
+talvez	S4_DxSec	85075744746	2019	Decentralized Reasoning on a Network of Aligned Ontologies with Link Keys	idem
+talvez	S4_DxSec	105055616897	2027	Improving Interoperability Among Defence and National Security Ontologies: Analysis and Evaluation Tasks	interoperabilidade de ontologias de defesa (veio da S4 v1)
+talvez	S5_ExSCAP	105015959460	2025	Towards Secure Cloud-Native Computing: Unveiling Kubernetes Misconfigurations with LLMs	K8s
+talvez	S5_ExSCAP	105044581002	2026	Kubernetes Misconfigurations in the Wild: Taxonomy, Evolution, and Automated Repair with LLMs	K8s (reparo)
+talvez	S5_ExSCAP	105009032339	2025	LLMSecConfig: An LLM-Based Approach for Fixing Software Container Misconfigurations	containers (reparo)
+talvez	S5_ExSCAP	105047334249	2026	Sentinel Polity: LLM-Grounded Policy-as-Code for IaC Hardening in Hyperscale Clouds	policy-as-code
+talvez	S5_ExSCAP	105031360300	2025	Enhancing DevOps Security with LLMs for Automation and Compliance	—
+talvez	S5_ExSCAP	105001370584	2024	Cloud SecNavigator: RAG Approach to Bridge Gaps and Strengthen Cloud Security Practices with RAGAS Assessment	RAG para boas práticas de nuvem
+talvez	WoS_novos	WOS-2	—	Towards a Taxonomy of Challenges in Security Control Implementation	motivação (implementação de controles)
+talvez	WoS_novos	WOS-3	—	MAS-SRE: A Multi-Agent System for Security Requirements Engineering	requisitos de segurança com agentes LLM
+talvez	WoS_novos	WOS-4	—	Thematic Exploration and Analysis of Cybersecurity Policies of Businesses: An NLP-Based Approach	NLP sobre políticas de segurança
+talvez	WoS_novos	WOS-5	—	An AI-powered DevSecOps tool for automated auditing of security requirements in Android applications: mSEC-AT	auditoria automática de requisitos (OWASP MASVS?)
+talvez	WoS_novos	WOS-6	—	Ground Truth Inference for Weakly Supervised Entity Matching	M2 (consistência em ER)
+talvez	arXiv	arXiv:2611.25342		Class-Conditional Conformal Triage for ICAO Face-Image Compliance under Class Imbalance	triagem conformal para conformidade (outro domínio)
+talvez	arXiv	arXiv:2607.24343		Beyond Aggregate Risk: Role-Stratified Conformal Risk Control for LLM Tool Calls	CRC estratificado (M1, condicional por grupo)
+talvez	arXiv	arXiv:2605.24463		Cost-Aware Adaptive Conformal Inference for Runtime Assurance in Dynamic Environments	conformal com custo (M3)
+talvez	arXiv	arXiv:2604.21854		Bounding the Black Box: A Statistical Certification Framework for AI Risk Regulation	certificação estatística para regulação
+talvez	arXiv	arXiv:2607.14157		Certified Domain Consistency for Multi-Domain Retrieval: Label-Free Per-Domain Contamination Control	garantia por domínio em recuperação (M1, cobertura por norma)
+talvez	arXiv	arXiv:2608.19194		Qualified Cross-References as a Verification Method: The Normative Environment of the EU AI Act	referências cruzadas normativas

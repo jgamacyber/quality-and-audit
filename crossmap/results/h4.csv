@@ -1,0 +1,5 @@
+llm,hypothesis,MCC_llm_scap,ci_lo,ci_hi,MCC_oscap,threshold,confirmed
+granite8b,H4a,0.4331,0.3835,0.48,0.9708,0.8,False
+qwen7b,H4a,0.2501,0.202,0.297,0.9708,0.8,False
+granite8b__v2,H4a-exploratória (prompt v2),0.6321,0.5947,0.6653,0.9708,0.8,False
+qwen7b__v2,H4a-exploratória (prompt v2),0.6181,0.5852,0.6516,0.9708,0.8,False

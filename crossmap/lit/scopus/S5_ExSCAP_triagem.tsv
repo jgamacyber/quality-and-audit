@@ -1,0 +1,20 @@
+scopus_id	ano	titulo	fonte	decisao_titulo	motivo
+105048316861	2026	ORACLE-REMEDIATE: Context-Aware, Safety-Verified LLM Remediation for CIS Benchmark Compliance on Oracle Multitenant	—	incluir	LLM + CIS Benchmark (conformidade de configuração) — mais próximo de H4
+85197911193	2024	RMF-GPT: GPT-3.5, Blockchain, NFT, Model Cards and OpenSCAP Enabled Intelligent RMF Automation System	—	incluir	LLM + OpenSCAP + RMF
+105035554064	2025	LLM-based Security Audit Assistant for Configuration File Analysis	—	incluir	auditoria de configuração com LLM (H4)
+105010316305	2025	Large Language Models as Configuration Validators	—	incluir	LLM valida configuração (H4)
+105016996811	2025	Configchecker: Automated Network Configuration Validation with LLM and Knowledge Graph	—	incluir	validação de configuração híbrida LLM+KG (H4)
+105045953068	2026	CAP: Detecting Network Device Misconfigurations with Context-Aware Prompting of LLMs	—	incluir	LLM para má configuração (H4); duplicado 105040692490
+105037863588	2026	MisConfDetect: Deterministic Misconfiguration Detection via Automated Validation Code Synthesis	—	incluir	LLM gera código de checagem determinística — análogo ao híbrido (H4)
+105035783542	2026	LLM-Based Misconfiguration Detection for AWS Serverless Computing	—	incluir	idem
+105048840354	2026	Domain-Tuned LLMs for Detecting Misconfigurations in Multi-Cloud Architectures	—	incluir	idem
+105015959460	2025	Towards Secure Cloud-Native Computing: Unveiling Kubernetes Misconfigurations with LLMs	—	talvez	K8s
+105044581002	2026	Kubernetes Misconfigurations in the Wild: Taxonomy, Evolution, and Automated Repair with LLMs	—	talvez	K8s (reparo)
+105009032339	2025	LLMSecConfig: An LLM-Based Approach for Fixing Software Container Misconfigurations	—	talvez	containers (reparo)
+105017377592	2026	ARPaCCino: An Agentic-RAG for Policy as Code Compliance	—	incluir	policy-as-code para conformidade
+105047334249	2026	Sentinel Polity: LLM-Grounded Policy-as-Code for IaC Hardening in Hyperscale Clouds	—	talvez	policy-as-code
+105055167360	2026	LLM-as-a-Judge for Security Assessment: Limitations, Adversarial Vulnerabilities, and Mitigation Directions	—	incluir	limites de LLM como juiz em segurança (evidência/H4)
+105031360300	2025	Enhancing DevOps Security with LLMs for Automation and Compliance	—	talvez	—
+105001370584	2024	Cloud SecNavigator: RAG Approach to Bridge Gaps and Strengthen Cloud Security Practices with RAGAS Assessment	—	talvez	RAG para boas práticas de nuvem
+105046234528	2026	An Automated Configuration Verification Framework for Substation Equipment Based on Security Baseline Compliance	—	duplicado de S2	—
+OUTROS	—	209 restantes	—	excluir	IaC genérico, prompt injection, hardening de modelos, hardware, anais

@@ -1,0 +1,39 @@
+# Configuração base do projeto. Todo experimento herda daqui.
+project: crossmap-eaai
+seeds: [0, 1, 2, 3, 4]          # mínimo de 5 seeds por resultado reportado
+
+source:
+  # Repositório do coautor, fixado num commit para reprodutibilidade.
+  repo_url: https://github.com/jgamacyber/quality-and-audit.git
+  commit: 0180e11a44993645947c8760a53aa777db066ea7
+  commit_date: "2026-11-05T18:39:50-03:00"
+  guides_glob: "docs/0*.html"
+  expected_requirements: 533
+
+oscal_80053:
+  url: https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json
+  path: oscal/NIST_SP-800-53_rev5_catalog.json
+  release: "5.2.0"
+  sha256: 64ca6b4161de51ab6af098a7d101d326f14c95e1abf721396cd8a049e8115eeb
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  splits: data/splits
+  results: results
+  figures: figures
+  llm_cache: cache/llm
+
+llm:
+  # Preencher na Fase 3. Revisão exata do checkpoint (hash do Hugging Face) é obrigatória.
+  temperature: 0.0
+  models: []                    # ex.: {name: qwen..., revision: <hash>}
+
+conformal:
+  alphas: [0.05, 0.10, 0.20]
+
+deferral:
+  # Razões de custo avaliadas na Fase 4 (c_FN/c_rev e c_FP/c_rev).
+  cost_ratios_fn: [1, 2, 5, 10, 20]
+  cost_ratios_fp: [1, 2, 5, 10, 20]

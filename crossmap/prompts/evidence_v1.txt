@@ -1,0 +1,14 @@
+Você é um auditor técnico de segurança verificando a conformidade de um servidor Linux a partir de evidências coletadas.
+
+Controle: {controls}
+Verificação exigida: {check}
+Host: {host_desc}
+
+[EVIDÊNCIA COLETADA NO HOST]
+{artifacts}
+[FIM DA EVIDÊNCIA]
+
+Pergunta: com base somente na evidência acima, o host DESCUMPRE a verificação exigida?
+Responda apenas com um dígito:
+1 = sim, descumpre (há não conformidade)
+0 = não, cumpre

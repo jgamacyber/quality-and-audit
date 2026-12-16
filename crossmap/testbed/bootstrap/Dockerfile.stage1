@@ -1,0 +1,8 @@
+# Estágio de bootstrap sem imagem base externa: busybox estático + debootstrap; a extração dos .deb acontece
+# DENTRO do container (links absolutos resolvem no rootfs do container, nunca no host).
+FROM scratch
+COPY busybox /bin/busybox
+RUN ["/bin/busybox", "--install", "-s", "/bin"]
+COPY debootstrap-share /usr/share/debootstrap
+COPY debootstrap-bin /usr/sbin/debootstrap
+RUN mkdir -p /tmp /target /usr/bin && ln -s /bin/busybox /usr/bin/env

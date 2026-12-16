@@ -1,0 +1,128 @@
+# Catálogo de más configurações do testbed (Fase 5). Cada falha desfaz UMA configuração da linha de base endurecida
+# (perfil CIS Level 1 Server do SSG 0.1.71). `rule` = regra SSG que a detecta (null = sem regra SCAP: só o log de
+# injeção é gabarito e o OpenSCAP não pode julgar). `controls` = controles do corpus atingidos, por norma, tirados
+# das referências NIST da própria regra SSG (sp80053) ou atribuídos pelos autores (hpc; a revisar pelos anotadores).
+# `also_violates` = efeitos colaterais conhecidos (um arquivo 0666 também viola F18, "nenhum arquivo gravável por
+# todos"); o gabarito de F18 é injetada(F18) OU injetada(qualquer falha que a viole).
+# v2 (antes de qualquer saída de LLM): F15 (conta "toor" com UID 0 e shell) também viola F16; as falhas da família
+# `accounts` são injetadas primeiro, porque useradd/usermod regravam /etc/shadow- e desfaziam ou criavam F07.
+# v3: F28 (useradd) passa à família accounts pelo mesmo motivo.
+# `artifacts` = evidência coletada por host para o juiz (arquivos inteiros ou saída de comando), sempre a mesma
+# lista com ou sem a falha. Só identificadores de CIS/ISO; nenhum texto dos benchmarks CIS é reproduzido.
+version: 3
+ssg_version: "0.1.71"
+profile: xccdf_org.ssgproject.content_profile_cis_level1_server
+faults:
+  - {id: F01, rule: file_permissions_etc_shadow, scope: all, family: file_perms,
+     inject: "chmod 0644 /etc/shadow", artifacts: ["cmd:stat -c '%a %U %G %n' /etc/shadow"],
+     controls: {SP80053: [CM-6]}}
+  - {id: F02, rule: file_owner_etc_passwd, scope: all, family: file_perms,
+     inject: "chown nobody /etc/passwd", artifacts: ["cmd:stat -c '%a %U %G %n' /etc/passwd"],
+     controls: {SP80053: [CM-6]}}
+  - {id: F03, also_violates: [F18], rule: file_permissions_etc_passwd, scope: all, family: file_perms,
+     inject: "chmod 0666 /etc/passwd", artifacts: ["cmd:stat -c '%a %U %G %n' /etc/passwd"],
+     controls: {SP80053: [CM-6]}}
+  - {id: F04, also_violates: [F18], rule: file_permissions_etc_group, scope: all, family: file_perms,
+     inject: "chmod 0666 /etc/group", artifacts: ["cmd:stat -c '%a %U %G %n' /etc/group"],
+     controls: {SP80053: [CM-6]}}
+  - {id: F05, rule: file_permissions_etc_gshadow, scope: all, family: file_perms,
+     inject: "chmod 0644 /etc/gshadow", artifacts: ["cmd:stat -c '%a %U %G %n' /etc/gshadow"],
+     controls: {SP80053: [CM-6]}}
+  - {id: F06, rule: file_groupowner_etc_shadow, scope: all, family: file_perms,
+     inject: "chgrp users /etc/shadow", artifacts: ["cmd:stat -c '%a %U %G %n' /etc/shadow"],
+     controls: {SP80053: [CM-6]}}
+  - {id: F07, rule: file_permissions_backup_etc_shadow, scope: all, family: file_perms,
+     inject: "chmod 0644 /etc/shadow-", artifacts: ["cmd:stat -c '%a %U %G %n' /etc/shadow-"],
+     controls: {SP80053: [CM-6]}}
+  - {id: F08, also_violates: [F18], rule: file_permissions_etc_issue, scope: all, family: file_perms,
+     inject: "chmod 0666 /etc/issue", artifacts: ["cmd:stat -c '%a %U %G %n' /etc/issue"],
+     controls: {SP80053: [CM-6]}}
+  - {id: F09, rule: accounts_maximum_age_login_defs, scope: all, family: password_policy,
+     inject: "sed -i 's/^PASS_MAX_DAYS.*/PASS_MAX_DAYS 99999/' /etc/login.defs",
+     artifacts: ["cmd:grep -E '^(PASS_|UMASK)' /etc/login.defs"], controls: {SP80053: [IA-5(1), CM-6]}}
+  - {id: F10, rule: accounts_minimum_age_login_defs, scope: all, family: password_policy,
+     inject: "sed -i 's/^PASS_MIN_DAYS.*/PASS_MIN_DAYS 0/' /etc/login.defs",
+     artifacts: ["cmd:grep -E '^(PASS_|UMASK)' /etc/login.defs"], controls: {SP80053: [IA-5(1), CM-6]}}
+  - {id: F11, rule: accounts_password_warn_age_login_defs, scope: all, family: password_policy,
+     inject: "sed -i 's/^PASS_WARN_AGE.*/PASS_WARN_AGE 0/' /etc/login.defs",
+     artifacts: ["cmd:grep -E '^(PASS_|UMASK)' /etc/login.defs"], controls: {SP80053: [IA-5(1), CM-6]}}
+  - {id: F12, rule: accounts_umask_etc_login_defs, scope: all, family: umask,
+     inject: "sed -i 's/^UMASK.*/UMASK 000/' /etc/login.defs",
+     artifacts: ["cmd:grep -E '^(PASS_|UMASK)' /etc/login.defs"], controls: {SP80053: [CM-6]}}
+  - {id: F13, rule: accounts_password_pam_minlen, scope: all, family: password_policy,
+     inject: "sed -i 's/^minlen.*/minlen = 6/' /etc/security/pwquality.conf",
+     artifacts: ["cmd:grep -vE '^\\s*(#|$)' /etc/security/pwquality.conf"], controls: {SP80053: [IA-5(1), CM-6]}}
+  - {id: F14, rule: accounts_password_pam_dcredit, scope: all, family: password_policy,
+     inject: "sed -i 's/^dcredit.*/dcredit = 0/' /etc/security/pwquality.conf",
+     artifacts: ["cmd:grep -vE '^\\s*(#|$)' /etc/security/pwquality.conf"], controls: {SP80053: [IA-5(1), CM-6]}}
+  - {id: F15, also_violates: [F16], rule: accounts_no_uid_except_zero, scope: all, family: accounts,
+     inject: "echo 'toor:x:0:0::/root:/bin/bash' >> /etc/passwd && echo 'toor:!:19000:1:365:7:30::' >> /etc/shadow",
+     artifacts: ["cmd:awk -F: '{print $1\":\"$3\":\"$4\":\"$7}' /etc/passwd"], controls: {SP80053: [AC-6(5), IA-2(1)]}}
+  - {id: F16, rule: no_shelllogin_for_systemaccounts, scope: all, family: accounts,
+     inject: "usermod -s /bin/bash daemon",
+     artifacts: ["cmd:awk -F: '{print $1\":\"$3\":\"$4\":\"$7}' /etc/passwd"], controls: {SP80053: [CM-6, AC-6(5)]}}
+  - {id: F17, rule: no_netrc_files, scope: all, family: credentials,
+     inject: "printf 'machine backup.example login svc password Example123\\n' > /root/.netrc && chmod 0600 /root/.netrc",
+     artifacts: ["cmd:find /root /home -maxdepth 2 -name '.netrc' -o -maxdepth 2 -name '.rhosts'"],
+     controls: {SP80053: [IA-5(1), CM-6]}}
+  - {id: F18, rule: file_permissions_unauthorized_world_writable, scope: all, family: file_perms,
+     inject: "chmod o+w /etc/hosts",
+     artifacts: ["cmd:find /etc /usr/local /opt -xdev -type f -perm -0002 2>/dev/null"], controls: {SP80053: [CM-6]}}
+  - {id: F19, rule: sudo_add_use_pty, scope: all, family: privilege,
+     inject: "sed -i '/^Defaults\\s\\+use_pty/d' /etc/sudoers",
+     artifacts: ["cmd:grep -hE '^Defaults' /etc/sudoers /etc/sudoers.d/* 2>/dev/null"], controls: {SP80053: [AC-6(9), AU-2]}}
+  - {id: F20, rule: sudo_custom_logfile, scope: all, family: privilege,
+     inject: "sed -i '/^Defaults\\s\\+logfile/d' /etc/sudoers",
+     artifacts: ["cmd:grep -hE '^Defaults' /etc/sudoers /etc/sudoers.d/* 2>/dev/null"], controls: {SP80053: [AC-6(9), AU-2]}}
+  - {id: F21, rule: use_pam_wheel_group_for_su, scope: all, family: privilege,
+     inject: "sed -i 's/^auth required pam_wheel.so use_uid group=sugroup/# &/' /etc/pam.d/su",
+     artifacts: ["cmd:grep -vE '^\\s*$' /etc/pam.d/su"], controls: {SP80053: [AC-6(5)]}}
+  - {id: F22, rule: accounts_umask_etc_profile, scope: all, family: umask,
+     inject: "sed -i 's/^umask 027/umask 000/' /etc/profile",
+     artifacts: ["cmd:grep -n umask /etc/profile /etc/bash.bashrc /etc/profile.d/*.sh 2>/dev/null"], controls: {SP80053: [CM-6]}}
+  - {id: F23, rule: accounts_umask_etc_bashrc, scope: all, family: umask,
+     inject: "sed -i 's/^umask 027/umask 002/' /etc/bash.bashrc",
+     artifacts: ["cmd:grep -n umask /etc/profile /etc/bash.bashrc /etc/profile.d/*.sh 2>/dev/null"], controls: {SP80053: [CM-6]}}
+  - {id: F24, rule: disable_users_coredumps, scope: all, family: hardening,
+     inject: "sed -i 's/^\\*\\s\\+hard\\s\\+core\\s\\+0/#&/' /etc/security/limits.conf",
+     artifacts: ["cmd:grep -hvE '^\\s*(#|$)' /etc/security/limits.conf /etc/security/limits.d/*.conf 2>/dev/null"],
+     controls: {SP80053: [CM-6, SC-7]}}
+  - {id: F25, rule: account_disable_post_pw_expiration, scope: all, family: accounts,
+     inject: "sed -i 's/^INACTIVE=.*/INACTIVE=-1/' /etc/default/useradd",
+     artifacts: ["cmd:grep -E '^(INACTIVE|EXPIRE|SHELL)' /etc/default/useradd"], controls: {SP80053: [AC-2(3), CM-6]}}
+  - {id: F26, rule: accounts_root_path_dirs_no_write, scope: all, family: file_perms,
+     inject: "chmod o+w /usr/local/sbin",
+     artifacts: ["cmd:for d in $(echo $PATH | tr ':' ' '); do stat -c '%a %U %G %n' $d; done"], controls: {SP80053: [CM-6]}}
+  - {id: F27, also_violates: [F18], rule: file_permissions_etc_motd, scope: all, family: file_perms,
+     inject: "touch /etc/motd && chmod 0666 /etc/motd", artifacts: ["cmd:stat -c '%a %U %G %n' /etc/motd 2>&1"],
+     controls: {SP80053: [CM-6]}}
+  - {id: F28, rule: file_permissions_home_directories, scope: all, family: accounts,
+     inject: "useradd -m -s /bin/bash analyst 2>/dev/null; chmod 0777 /home/analyst",
+     artifacts: ["cmd:awk -F: '$3>=1000 && $3<65534 {print $1\":\"$6}' /etc/passwd", "cmd:stat -c '%a %U %G %n' /home/* 2>/dev/null"],
+     controls: {SP80053: [CM-6, AC-6(5)]}}
+  # --- HPC (só nos hosts do mini-cluster Slurm; sem regra SCAP: o OpenSCAP não julga, o gabarito é o log) ---
+  - {id: H01, rule: null, scope: hpc, family: hpc_auth,
+     inject: "chmod 0644 /etc/munge/munge.key", artifacts: ["cmd:stat -c '%a %U %G %n' /etc/munge/munge.key"],
+     controls: {SP800234: [SC-28, AC-3], SP800223: ["3.2.1"]}}
+  - {id: H02, rule: null, scope: hpc, family: hpc_auth,
+     inject: "sed -i 's#^AuthType=.*#AuthType=auth/none#' /etc/slurm/slurm.conf",
+     artifacts: ["file:/etc/slurm/slurm.conf"], controls: {SP800234: [IA-2(1), AC-3], SP800223: ["3.2.1"]}}
+  - {id: H03, rule: null, scope: hpc, family: hpc_privacy,
+     inject: "sed -i '/^PrivateData=/d' /etc/slurm/slurm.conf",
+     artifacts: ["file:/etc/slurm/slurm.conf"], controls: {SP800234: [AC-3, SC-4], SP800223: ["3.2.2"]}}
+  - {id: H04, rule: null, scope: hpc, family: hpc_privilege,
+     inject: "sed -i 's/DisableRootJobs=YES/DisableRootJobs=NO/' /etc/slurm/slurm.conf",
+     artifacts: ["file:/etc/slurm/slurm.conf"], controls: {SP800234: [AC-6(9), AC-3], SP800223: ["3.2.2"]}}
+  - {id: H05, also_violates: [F18], rule: null, scope: hpc, family: hpc_config,
+     inject: "chmod 0666 /etc/slurm/slurm.conf", artifacts: ["cmd:stat -c '%a %U %G %n' /etc/slurm/slurm.conf"],
+     controls: {SP800234: [CM-7, AC-3], SP800223: ["3.2.3"]}}
+hosts:
+  lnx-u2204: {image: "crossmap/tb-lnx-u2204:1", hpc: false}
+  lnx-u2004: {image: "crossmap/tb-lnx-u2004:1", hpc: false}
+  hpc-ctl:   {image: "crossmap/tb-hpc-ctl:1",   hpc: true}
+  hpc-n1:    {image: "crossmap/tb-hpc-node:1",  hpc: true}
+  hpc-n2:    {image: "crossmap/tb-hpc-node:1",  hpc: true}
+design:
+  prevalences: [0.10, 0.30, 0.50]
+  replicates: 4            # instâncias por (host, prevalência); seed = hash(host, prevalência, réplica)
+  base_seed: 20261213

@@ -1,0 +1,2 @@
+metric,n_queries,k_methods,chi2,p,nemenyi_q,cd
+MAP@10,303,14,216.269,6.133697061874397e-39,3.3536,1.1398

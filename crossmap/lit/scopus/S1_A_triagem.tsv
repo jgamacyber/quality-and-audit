@@ -1,0 +1,20 @@
+scopus_id	ano	titulo	fonte	decisao_titulo	motivo
+105055618743	2026	Leveraging artificial intelligence for cross-framework cybersecurity control mapping: a hybrid natural language processing approach	J. King Saud Univ. Comput. Inf. Sci.	incluir	mapeamento entre frameworks com NLP — concorrente direto
+105034771964	2026	Semantic Similarity-Based AI RMF and NIST SP 800-53 Integrated Crosswalk Structured Process	IEEE Access 14:52324-52341	incluir	crosswalk AI RMF x 800-53 por similaridade semântica — concorrente direto
+105014516369	2025	Efficacy of Large Language Models in Mapping Cloud Security Requirements: A Data-Centric View	CCIS	incluir	LLM para mapeamento de requisitos de segurança
+85119366968	2021	AI-Assisted Security Controls Mapping for Clouds Built for Regulated Workloads	IEEE CLOUD 2021	incluir	mapeamento de controles assistido por IA
+105058292167	2026	Unified Threat to Control Framework with NLP-Assisted Harmonization In IT, OT, and IoT Sectors	IEEE VTC	incluir	harmonização de controles com NLP
+105047772667	2026	Risk Management Framework for LLM-Enabled Identity Tools: Mapping OWASP LLM Top 10 to NIST CSF 2.0	IEEE EuroS&P Workshops	incluir	mapeamento OWASP LLM x CSF 2.0 (manual?) — verificar
+85197935196	2024	From COBIT to ISO 42001: Evaluating cybersecurity frameworks ... commercializing large language models	Computers & Security 144:103964	incluir	já em extracao.csv
+105055181154	2027	AI-Assisted Cybersecurity Compliance Auditing: A RAG-Based Approach	CCIS	incluir	auditoria de conformidade com RAG (evidência)
+105055683880	2026	Automating Security Risk Assessment: A RAG-Based Approach for Compliance Auditing	IEEE conf.	incluir	auditoria de conformidade com RAG (evidência) — possível versão do anterior
+105046110774	2026	Fine-Tuned Organization-Specific LLMs for Security Compliance: Improving Accuracy and Style Consistency	IEEE conf.	incluir	LLM para conformidade
+105037445927	2026	Intelligent Security Posture Orchestration: Framework for Automated Network Device Security Assessment and Regulatory Mapping	IEEE conf.	incluir	avaliação técnica de configuração + mapeamento regulatório (H4)
+85214085112	2025	An Automated Compliance Framework for Critical Infrastructure Security Through Artificial Intelligence	IEEE Access 13:4436-4459	incluir	conformidade automatizada com IA
+105052970117	2026	An Automated Risk-Based Critical Security Control Selection Approach for Research Infrastructures	IEEE Access 14:161128-161145	talvez	seleção de controles CIS — adjacente
+105050712491	2026	From Security Standards to Adversary Emulation: An AI-Assisted Framework for ICS Security Assessment	IEEE/IFIP DSN	talvez	normas -> emulação; adjacente
+105042734922	2026	Toward a Unified View of Cybersecurity Ontologies: A Systematic Review and Conceptual Consolidation	Applied Sciences 16(12):6185	talvez	ontologias de segurança (alternativa ao mapeamento)
+105014401366	2025	Enhancing Cybersecurity Curriculum Development Through European Cybersecurity Framework and Transformer Models	LNCS 15999	talvez	alinhamento texto–framework com transformers
+105058101517	2026	Human-Supervised Agentic LLM Workflows for Industrial Cybersecurity: NIST-Aligned Task Mapping	HSI	talvez	mapeamento de tarefas a NIST
+105044230766	2026	A Two-Stage Transformer-Based Framework for Command-Line Classification and MITRE ATT&CK Technique Mapping	IEEE AIIoT	excluir	mapeamento para ATT&CK (taxonomia de ameaças, não normas) — citar só como adjacente se preciso
+OUTROS	—	62 registros restantes	—	excluir	fora do escopo (controle de sistemas físicos, robótica, energia, anais completos, saúde, etc.)

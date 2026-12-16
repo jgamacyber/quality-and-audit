@@ -1,0 +1,17 @@
+{
+  "stage": "dense",
+  "env": {
+    "torch": null,
+    "transformers": null,
+    "sentence_transformers": null,
+    "bitsandbytes": null,
+    "accelerate": null,
+    "gpu": null
+  },
+  "n_queries": 3,
+  "include_zeroshot": false,
+  "model": "intfloat/multilingual-e5-large",
+  "revision": "fakesha0123456789",
+  "prefix": "query: ",
+  "wall_time_s": 0.0
+}

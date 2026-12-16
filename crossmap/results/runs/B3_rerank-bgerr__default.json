@@ -1,0 +1,19 @@
+{
+  "stage": "rerank",
+  "env": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "sentence_transformers": "5.7.0",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.16.0",
+    "gpu": "Tesla T4"
+  },
+  "n_queries": 303,
+  "include_zeroshot": false,
+  "pool_size_mean": 24.41,
+  "model": "BAAI/bge-reranker-v2-m3",
+  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "wall_time_s": 160.7,
+  "emissions_kg_co2eq": 0.0005658871997702919,
+  "energy_kwh": 0.0034183402756669656
+}

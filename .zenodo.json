@@ -1,0 +1,44 @@
+{
+  "upload_type": "software",
+  "title": "quality-and-audit: audit guides and the CrossMap replication package for conformal crosswalks between security standards",
+  "description": "<p>Repository archive containing (i) six offline HTML audit guides in Portuguese covering ISO/IEC 27090, ISO/IEC 42001, NIST AI RMF, ISO/IEC 27001, NIST CSF 2.0, ISO/IEC 27701, NIST Privacy Framework, NIST SP 800-53, CIS Controls, ISO/IEC 27005, ISO 31000, COSO ERM, NIST SP 800-223 and NIST SP 800-234, and (ii) the folder <code>crossmap/</code>, the replication package of the article <em>Conformal crosswalks between security standards: coverage guarantees, cost-aware deferral and evidence verification with local language models</em>: code, benchmark splits built from official NIST crosswalks, prompts, cached language-model outputs, results, the evidence testbed definitions and the materials of the expert assessment. Texts of ISO/IEC, COSO and CIS standards are not redistributed; requirements are referenced by identifier.</p>",
+  "creators": [
+    {
+      "name": "Santos, Rômulo Ferreira dos",
+      "affiliation": "Brazilian Laboratory for Intelligent Systems (BLIS-Cyber)"
+    },
+    {
+      "name": "Silva, Jaime de Melo Gama da",
+      "affiliation": "Brazilian Laboratory for Intelligent Systems (BLIS-Cyber)"
+    },
+    {
+      "name": "D'Addea, Beatriz Chieffi Failla",
+      "affiliation": "Brazilian Laboratory for Intelligent Systems (BLIS-Cyber)"
+    },
+    {
+      "name": "Conte, Pietro Giacomin",
+      "affiliation": "Brazilian Laboratory for Intelligent Systems (BLIS-Cyber)"
+    },
+    {
+      "name": "Alves, Tarik César Oliveira e",
+      "affiliation": "Brazilian Laboratory for Intelligent Systems (BLIS-Cyber)"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "v1.0.0",
+  "language": "eng",
+  "keywords": [
+    "conformal prediction",
+    "security standards",
+    "crosswalk",
+    "compliance mapping",
+    "learning to defer",
+    "large language models",
+    "security auditing",
+    "OpenSCAP",
+    "NIST",
+    "ISO/IEC 27001"
+  ],
+  "notes": "Funding: Coordenação de Aperfeiçoamento de Pessoal de Nível Superior, Brasil (CAPES), doctoral scholarship 88887.397546/2026-00 to R. F. dos Santos."
+}

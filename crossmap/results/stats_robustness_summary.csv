@@ -1,0 +1,6 @@
+factor,finding,file
+"tamanho da calibração (M1, α 0,10)",25%: cobertura 0.931 [0.857–0.977]; 50%: cobertura 0.949 [0.914–0.970]; 75%: cobertura 0.919 [0.871–0.957]; 100%: cobertura 0.917 [0.917–0.917],stats_calibration_size.csv
+razão de custos (M3),m3pk vence 9/20 células; economia vs revisão integral 46%–95%,stats_cost_ratio.csv
+"prevalência de falhas (Fase 5, LLM)",granite8b 0.1: 0.39; granite8b 0.3: 0.44; granite8b 0.5: 0.45; qwen7b 0.1: 0.29; qwen7b 0.3: 0.22; qwen7b 0.5: 0.28; granite8b__v2 0.1: 0.55; granite8b__v2 0.3: 0.62; granite8b__v2 0.5: 0.65; qwen7b__v2 0.1: 0.57; qwen7b__v2 0.3: 0.59; qwen7b__v2 0.5: 0.55,evidence_by_prevalence.csv
+troca de LLM (M1+M3 vs baseline),granite8b(B4): Δ -0.44; phi35mini(B4): Δ -0.91; qwen7b(B4): Δ -1.13; granite8b(B5): Δ -1.81; phi35mini(B5): Δ -0.24; qwen7b(B5): Δ -2.12,ablation.csv
+"paráfrases do prompt (B4 Granite, 6 redações)",MAP@10 0.519–0.584 (dp 0.028); P@1 0.476–0.613 (dp 0.055); Spearman vs original 0.57–0.81,stats_paraphrases.csv

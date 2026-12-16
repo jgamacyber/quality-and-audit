@@ -1,0 +1,17 @@
+{
+  "stage": "rerank",
+  "env": {
+    "torch": null,
+    "transformers": null,
+    "sentence_transformers": null,
+    "bitsandbytes": null,
+    "accelerate": null,
+    "gpu": null
+  },
+  "n_queries": 3,
+  "include_zeroshot": false,
+  "pool_size_mean": 20.0,
+  "model": "BAAI/bge-reranker-v2-m3",
+  "revision": "fakesha0123456789",
+  "wall_time_s": 0.0
+}

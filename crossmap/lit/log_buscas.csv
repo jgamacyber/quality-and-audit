@@ -1,0 +1,26 @@
+base,data,bloco,consulta_id,campo,filtro_ano,registros,obs
+Scopus (via Portal CAPES/CAFe UnB),2026-12-13,A,A,TITLE-ABS-KEY,>2018,80,string do bloco A em strings.txt
+Scopus (via Portal CAPES/CAFe UnB),2026-12-13,B,B,TITLE-ABS-KEY,>2021,1613,amplo; triagem via S2
+Scopus (via Portal CAPES/CAFe UnB),2026-12-13,C,C,TITLE-ABS-KEY,>2018,21035,amplo (métodos conformal/deferência em geral); triagem via S3
+Scopus (via Portal CAPES/CAFe UnB),2026-12-13,D,D,TITLE-ABS-KEY,>2018,1361,amplo; triagem via S4
+Scopus (via Portal CAPES/CAFe UnB),2026-12-13,E,E,TITLE-ABS-KEY,>2018,2970,amplo; triagem via S5
+Scopus (via Portal CAPES/CAFe UnB),2026-12-13,F,F,TITLE-ABS-KEY,>2018,767,bloco da H5 — retirado com a Fase 6 (D4); não triado
+Scopus (via Portal CAPES/CAFe UnB),2026-12-13,A,S1_A,TITLE-ABS-KEY,>2018,80,= bloco A; 80 triados por título
+Scopus (via Portal CAPES/CAFe UnB),2026-12-13,B∩mapeamento,S2_BxMap,TITLE-ABS-KEY,>2021,99,99 triados
+Scopus (via Portal CAPES/CAFe UnB),2026-12-13,C∩segurança,S3_CxSec_v1,TITLE-ABS-KEY,>2018,1185,ruído de "standard*" (desvio-padrão); 200 mais recentes triados
+Scopus (via Portal CAPES/CAFe UnB),2026-12-13,C∩segurança,S3_CxSec_v2,TITLE-ABS-KEY,>2018,36,termos de segurança restritos; 36 triados
+Scopus (via Portal CAPES/CAFe UnB),2026-12-13,D∩segurança,S4_DxSec_v1,TITLE-ABS-KEY,>2018,309,dominado por CycleGAN; 200 mais recentes triados
+Scopus (via Portal CAPES/CAFe UnB),2026-12-13,D∩matching,S4_DxSec_v2,TITLE-ABS-KEY,>2018,83,segundo termo = ontology/schema/entity matching|crosswalk|controle|conformidade; 83 triados
+Scopus (via Portal CAPES/CAFe UnB),2026-12-13,E∩SCAP,S5_ExSCAP,TITLE-ABS-KEY,>2018,227,227 triados
+Web of Science Core Collection (via Portal CAPES),2026-12-13,A,S1_A,TS,2019-2027,58,54 títulos lidos (8 não renderizados na pág. 1); novos vs. Scopus: NSCAT; Taxonomy of Challenges in Security Control Implementation; MAS-SRE; Thematic Exploration of Cybersecurity Policies (NLP)
+Web of Science Core Collection (via Portal CAPES),2026-12-13,B∩mapeamento,S2_BxMap,TS,2022-2027,78,41 lidos por relevância; novos: mSEC-AT; Securing LLMs quantitative assurance; Beyond Textual Compliance (power grid)
+Web of Science Core Collection (via Portal CAPES),2026-12-13,C∩segurança,S3_CxSec_v2,TS,2019-2027,16,11 lidos; nenhum novo relevante
+Web of Science Core Collection (via Portal CAPES),2026-12-13,D∩matching,S4_DxSec_v2,TS,2019-2027,53,41 lidos; novo: Ground Truth Inference for Weakly Supervised Entity Matching (talvez)
+Web of Science Core Collection (via Portal CAPES),2026-12-13,E∩SCAP,S5_ExSCAP,TS,2019-2027,127,18 mais relevantes lidos; nenhum novo (sobreposição com Scopus S5 = 227)
+IEEE Xplore (via Portal CAPES),2026-12-13,A,S1_A_ieee,All Metadata,2019-2027,93,93 lidos; novos vs. Scopus/WoS listados em scopus/IEEE_novos_triagem.tsv
+ACM Digital Library,2026-12-13,A,S1_A_acm,AllField,2019-,NA,não consultada: bloqueio anti-robô; decisão do usuário (16:02) de prosseguir sem a ACM — limitação declarada
+arXiv (busca avançada),2026-12-13,A,arXiv_crosswalk,all+abstract,2019-,18,crosswalk ∩ (security|compliance|controls); 18 lidos
+arXiv (busca avançada),2026-12-13,A,arXiv_controlmap,abstract,2019-,29,"control mapping" ∩ (security|compliance|framework); 29 lidos
+arXiv (busca avançada),2026-12-13,C,arXiv_conformal_compl,abstract,2019-,437,conformal ∩ (compliance|security controls|regulat*); 200 mais recentes lidos (ruído de física: "conformal field theory")
+arXiv (busca avançada),2026-12-13,A,arXiv_nist_iso,abstract,2019-,3,3 lidos
+arXiv (busca avançada),2026-12-13,A,arXiv_seccontrols,abstract,2019-,3,"security controls" mapping ∩ language model; 3 lidos

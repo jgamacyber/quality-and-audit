@@ -1,0 +1,10 @@
+{
+  "n_examples": 388,
+  "n_anchors": 168,
+  "train_s": 105.4,
+  "train_loss": 1.7852,
+  "steps": 75,
+  "seed": 1,
+  "fold": 3,
+  "held_out_pair": "CSF2–SP80053"
+}

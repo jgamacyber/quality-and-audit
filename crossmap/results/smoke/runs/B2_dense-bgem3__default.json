@@ -1,0 +1,17 @@
+{
+  "stage": "dense",
+  "env": {
+    "torch": null,
+    "transformers": null,
+    "sentence_transformers": null,
+    "bitsandbytes": null,
+    "accelerate": null,
+    "gpu": null
+  },
+  "n_queries": 3,
+  "include_zeroshot": false,
+  "model": "BAAI/bge-m3",
+  "revision": "fakesha0123456789",
+  "prefix": "",
+  "wall_time_s": 0.0
+}

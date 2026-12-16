@@ -1,0 +1,12 @@
+id	titulo	decisao_titulo	motivo
+arXiv:2608.07515	Bridging AI Risk Frameworks: Reconciling ISO/IEC 42001, the NIST AI Risk Management Framework, and ...	incluir	crosswalk entre normas que estão no nosso benchmark — concorrente/comparação direta
+arXiv:2604.22789	UGAF-ITS: A Standards Harmonization Framework and Validation Tool for Multi-Framework AI Governance	incluir	harmonização multi-framework
+arXiv:2610.22702	ACE: An AI-Orchestrated Intrusion Detection and Compliance Mapping Engine	incluir	mapeamento de conformidade automatizado
+arXiv:2610.07866	The Amplifier Effect: Human-Factor Risks of AI-Suggested Correlation and Auto-Propagation in Multi-Framework ...	incluir	risco de propagação automática entre frameworks — motiva M2/M3
+arXiv:2611.25342	Class-Conditional Conformal Triage for ICAO Face-Image Compliance under Class Imbalance	talvez	triagem conformal para conformidade (outro domínio)
+arXiv:2607.24343	Beyond Aggregate Risk: Role-Stratified Conformal Risk Control for LLM Tool Calls	talvez	CRC estratificado (M1, condicional por grupo)
+arXiv:2605.24463	Cost-Aware Adaptive Conformal Inference for Runtime Assurance in Dynamic Environments	talvez	conformal com custo (M3)
+arXiv:2604.21854	Bounding the Black Box: A Statistical Certification Framework for AI Risk Regulation	talvez	certificação estatística para regulação
+arXiv:2607.14157	Certified Domain Consistency for Multi-Domain Retrieval: Label-Free Per-Domain Contamination Control	talvez	garantia por domínio em recuperação (M1, cobertura por norma)
+arXiv:2608.19194	Qualified Cross-References as a Verification Method: The Normative Environment of the EU AI Act	talvez	referências cruzadas normativas
+arXiv:2507.10584	ARPaCCino: An Agentic-RAG for Policy as Code Compliance	duplicado de S5	—

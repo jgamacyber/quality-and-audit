@@ -1,0 +1,16 @@
+Atue como auditor experiente em conformidade com múltiplas normas de segurança, privacidade e riscos.
+
+Compare os dois requisitos abaixo, que pertencem a normas distintas.
+
+[REQUISITO 1] Norma: {norm_a}
+Identificador: {id_a}
+{text_a}
+
+[REQUISITO 2] Norma: {norm_b}
+Identificador: {id_b}
+{text_b}
+{examples}
+Pergunta: uma evidência de auditoria reunida para um dos requisitos poderia ser aproveitada, no todo ou em parte, para o outro? Ou seja, os dois exigem coisas que se sobrepõem de forma relevante?
+Responda apenas com um dígito:
+1 = sim, há sobreposição relevante
+0 = não há sobreposição relevante

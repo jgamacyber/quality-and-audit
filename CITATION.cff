@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these guides or the CrossMap replication package, please cite them as below."
+title: "quality-and-audit: audit guides and the CrossMap replication package for conformal crosswalks between security standards"
+type: software
+version: v1.0.0
+license: MIT
+repository-code: "https://github.com/jgamacyber/quality-and-audit"
+authors:
+  - family-names: "dos Santos"
+    given-names: "Rômulo Ferreira"
+    email: "romulodba@gmail.com"
+    affiliation: "Brazilian Laboratory for Intelligent Systems (BLIS-Cyber)"
+  - family-names: "da Silva"
+    given-names: "Jaime de Melo Gama"
+    affiliation: "Brazilian Laboratory for Intelligent Systems (BLIS-Cyber)"
+  - family-names: "D'Addea"
+    given-names: "Beatriz Chieffi Failla"
+    affiliation: "Brazilian Laboratory for Intelligent Systems (BLIS-Cyber)"
+  - family-names: "Conte"
+    given-names: "Pietro Giacomin"
+    affiliation: "Brazilian Laboratory for Intelligent Systems (BLIS-Cyber)"
+  - family-names: "Alves"
+    given-names: "Tarik César Oliveira e"
+    affiliation: "Brazilian Laboratory for Intelligent Systems (BLIS-Cyber)"
+keywords:
+  - conformal prediction
+  - security standards
+  - crosswalk
+  - compliance mapping
+  - large language models

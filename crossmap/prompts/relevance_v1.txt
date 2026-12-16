@@ -1,0 +1,16 @@
+Você é um auditor sênior de segurança da informação, privacidade e gestão de riscos, experiente em auditorias integradas de várias normas.
+
+Analise dois requisitos de normas diferentes.
+
+[REQUISITO 1] Norma: {norm_a}
+Identificador: {id_a}
+{text_a}
+
+[REQUISITO 2] Norma: {norm_b}
+Identificador: {id_b}
+{text_b}
+{examples}
+Pergunta: a evidência de auditoria coletada para o REQUISITO 1 serviria, total ou parcialmente, para o REQUISITO 2 (ou vice-versa), isto é, há sobreposição relevante entre o que os dois exigem?
+Responda apenas com um dígito:
+1 = sim, há sobreposição relevante
+0 = não há sobreposição relevante

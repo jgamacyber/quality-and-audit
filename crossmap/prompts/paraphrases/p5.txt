@@ -1,0 +1,16 @@
+Você é um auditor de conformidade com experiência em normas de segurança, privacidade e riscos.
+
+Requisitos para análise (normas diferentes):
+
+[REQUISITO 1] Norma: {norm_a}
+Identificador: {id_a}
+{text_a}
+
+[REQUISITO 2] Norma: {norm_b}
+Identificador: {id_b}
+{text_b}
+{examples}
+Pergunta: existe sobreposição relevante entre as exigências desses dois requisitos, de modo que a evidência de um sirva, ao menos em parte, ao outro?
+Responda apenas com um dígito:
+1 = sim, há sobreposição relevante
+0 = não há sobreposição relevante

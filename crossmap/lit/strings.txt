@@ -1,0 +1,41 @@
+# Strings de busca — Fase 1 (versão 1, 12/12/2026)
+# Rodar em Scopus (TITLE-ABS-KEY), Web of Science (TS=), IEEE Xplore, ACM DL, ScienceDirect e arXiv.
+# Período: 2019–2026. Idioma: inglês. Registrar data, base e número de resultados em lit/log_buscas.csv.
+
+## Bloco A — mapeamento de controles/normas por NLP/LLM (núcleo)
+TITLE-ABS-KEY( ("large language model*" OR LLM* OR "natural language processing" OR "sentence embedding*" OR transformer*)
+  AND ("security control*" OR "control framework*" OR "information security standard*" OR "ISO 27001" OR "ISO/IEC 27001"
+       OR "NIST CSF" OR "cybersecurity framework" OR "SP 800-53" OR "CIS Controls" OR "ISO 42001")
+  AND (mapping OR crosswalk OR "cross-walk" OR alignment OR "gap analysis" OR traceability OR harmoni*ation) )
+  AND PUBYEAR > 2018
+
+## Bloco B — conformidade e auditoria automatizadas com LLM
+TITLE-ABS-KEY( ("large language model*" OR LLM* OR "generative AI")
+  AND (compliance OR "conformity assessment" OR audit* OR GRC)
+  AND (security OR cybersecurity OR "information security") )
+  AND PUBYEAR > 2021
+
+## Bloco C — incerteza, garantia e abstenção em mapeamento/alinhamento
+TITLE-ABS-KEY( ("conformal prediction" OR "conformal risk control" OR "selective prediction" OR "learning to defer"
+       OR abstention OR "reject option" OR calibration)
+  AND (mapping OR matching OR alignment OR "entity resolution" OR "ontology matching" OR "link prediction") )
+  AND PUBYEAR > 2018
+
+## Bloco D — consistência entre múltiplos alinhamentos
+TITLE-ABS-KEY( ("cycle consistency" OR "cycle-consistent" OR "permutation synchroni*ation" OR "alignment composition"
+       OR "network of ontologies" OR "transitiv*")
+  AND (matching OR alignment OR mapping OR crosswalk) )
+
+## Bloco E — verificação de evidência técnica
+TITLE-ABS-KEY( ("large language model*" OR LLM*)
+  AND ("configuration" OR "evidence" OR "audit log*" OR SCAP OR "CIS Benchmark*" OR STIG OR hardening)
+  AND (compliance OR audit* OR verification) )
+
+## Bloco F — estudo com especialistas e viés de automação
+TITLE-ABS-KEY( ("automation bias" OR overreliance OR "over-reliance" OR "human-AI collaboration")
+  AND (expert* OR auditor* OR analyst*) AND (accuracy OR time OR workload) )
+
+## Busca complementar
+- Anais do Ontology Matching Workshop / OAEI (2022–2025).
+- EAAI (ScienceDirect, filtro por revista): blocos A, B e C com "Engineering Applications of Artificial Intelligence" no campo SRCTITLE.
+- Snowballing para trás e para frente nos 10 trabalhos mais próximos (lit/extracao.csv, relevancia = alta).

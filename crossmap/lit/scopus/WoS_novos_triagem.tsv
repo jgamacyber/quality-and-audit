@@ -1,0 +1,7 @@
+id	ano	titulo	decisao_titulo	motivo
+WOS-1	—	NSCAT: LLM-Driven firewall configuration auditing with Retrieval-Augmented Generation (RAG) based NIST SP 800-53 mapping	incluir	auditoria de configuração + mapeamento a 800-53 (H4 e mapeamento) — mais próximo do pipeline de evidência
+WOS-2	—	Towards a Taxonomy of Challenges in Security Control Implementation	talvez	motivação (implementação de controles)
+WOS-3	—	MAS-SRE: A Multi-Agent System for Security Requirements Engineering	talvez	requisitos de segurança com agentes LLM
+WOS-4	—	Thematic Exploration and Analysis of Cybersecurity Policies of Businesses: An NLP-Based Approach	talvez	NLP sobre políticas de segurança
+WOS-5	—	An AI-powered DevSecOps tool for automated auditing of security requirements in Android applications: mSEC-AT	talvez	auditoria automática de requisitos (OWASP MASVS?)
+WOS-6	—	Ground Truth Inference for Weakly Supervised Entity Matching	talvez	M2 (consistência em ER)

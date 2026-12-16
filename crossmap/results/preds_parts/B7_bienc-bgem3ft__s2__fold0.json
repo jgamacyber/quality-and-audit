@@ -1,0 +1,10 @@
+{
+  "n_examples": 384,
+  "n_anchors": 128,
+  "train_s": 102.4,
+  "train_loss": 1.8977,
+  "steps": 72,
+  "seed": 2,
+  "fold": 0,
+  "held_out_pair": "AIRMF–ISO42001"
+}

@@ -1,0 +1,40 @@
+{
+  "stage": "llm",
+  "env": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "sentence_transformers": "5.7.0",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.16.0",
+    "gpu": "Tesla T4"
+  },
+  "n_queries": 303,
+  "include_zeroshot": false,
+  "pool_size_mean": 24.41,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "mode": "fewshot",
+  "n_prompts": 7395,
+  "n_model_calls": 7395,
+  "n_cached": 0,
+  "option_token_ids": {
+    "1": [
+      16
+    ],
+    "0": [
+      15
+    ]
+  },
+  "attn_implementation": "sdpa",
+  "option_mass": {
+    "mean": 1.0,
+    "min": 0.9999998211860657,
+    "share_below_0.5": 0.0,
+    "n": 7395
+  },
+  "prompt_template": "prompts/relevance_v1.txt",
+  "prompt_sha256": "2cd2759ef9ea4a1fc155827c588689233632aabacef7b4a7af026062ce8d397c",
+  "wall_time_s": 3163.9,
+  "emissions_kg_co2eq": 0.011872287263791305,
+  "energy_kwh": 0.07171662079400216
+}
