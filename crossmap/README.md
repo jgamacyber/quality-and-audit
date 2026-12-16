@@ -48,7 +48,7 @@ article's appendix.
 - Texts of ISO/IEC, COSO and CIS standards: requirements are referenced by identifier only. NIST publications used as
   ground truth are public and listed with checksums in `data/raw/MANIFEST_external.csv`.
 - Ubuntu package archives for the testbed images (`testbed/debs/`): rebuilt by `testbed/build_images.sh`.
-- The key of the expert assessment (`annotation/kit/key.csv`) until the assessment is complete, to keep it blind.
+- The keys of the expert assessment (`annotation/kit/key.csv` and `annotation/candidates_zeroshot_key.csv`) until the assessment is complete, to keep it blind. Until then, `tests/test_gold.py::test_annotation_files_consistent` and `python -m crossmap.experts.kit` cannot run; both files will be released in v1.1.0.
 
 ## Use of generative AI
 
